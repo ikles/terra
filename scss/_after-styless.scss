@@ -1,0 +1,21 @@
+@media (max-width : 1440px) {
+/*.hero__main {
+  flex: 1 1 600px;
+  max-width: 600px;
+}
+.hero__aside {
+  flex: 1 1 300px;
+  max-width: 300px;
+}*/
+}//1440
+
+@media (max-width : 767px) {
+  
+}//767
+
+@media only screen and (max-width : 320px) {
+  body, body > * {
+    width: auto;
+    min-width: 320px;
+  }
+}
