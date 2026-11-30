@@ -133,6 +133,17 @@ body {
   margin-bottom: 20px;
 }
 
+.h3 {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.3;  
+  color: #fff;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  @media (max-width : 575px) {
+    font-size: 12px;
+  }
+}
 
 .btn,
 .btn-o,
@@ -585,9 +596,6 @@ body {
   font-size: 16px;
   font-weight: 600;
   line-height: 1.4;
-  &._wh {
-    color: #FFF;
-  }
 }
 
 .depts__grid {
@@ -1478,6 +1486,7 @@ textarea {
   position: relative;
   z-index: 1;
   margin-top: 72px;
+  
 }
 
 .phero__info--projects {
@@ -1496,6 +1505,15 @@ textarea {
   max-width: 572px;
   margin-top: 20px;
 }
+
+.phero__info {
+  max-width: 670px;
+  @media (max-width : 1440px) {
+    max-width: 500px;
+  }
+}
+
+
 
 .phero__tags {
   display: flex;
@@ -2359,8 +2377,7 @@ textarea {
 
 .workflow__grid {
   display: grid;
-  grid-template-columns: 927px minmax(0, 1fr);
-  align-items: start;
+  grid-template-columns: 927px minmax(0, 1fr);  
   gap: 20px;
   margin-top: 30px;
 }
@@ -2443,14 +2460,15 @@ textarea {
 .benefits {
   background: #0e5e81;
   color: #ffffff;
+  padding: 60px 0;
+  margin-top: 60px;
 }
 
 .benefits__inner {
   display: grid;
-  grid-template-columns: 453px minmax(0, 1fr);
-  align-items: center;
-  gap: 24px;
-  min-height: 264px;
+  grid-template-columns: 1fr 66.2%;    
+  align-items: flex-start;
+  gap: 0 24px;  
 }
 
 .benefits__title {
@@ -2676,6 +2694,14 @@ textarea {
   font-size: 18px;
   font-weight: 600;
   line-height: 1;
+  i {
+    width: 20px;
+    height: 10px;
+    flex: none;    
+    background-image: url(../img/arrow-blue.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+  }
 }
 
 .gro-bottom-card__link:hover {
@@ -2737,3 +2763,7 @@ textarea {
 @import "_index.scss";
 @import "_page0.scss";
 @import "_after-styless";
+
+._wh {
+  color: #FFF;
+}

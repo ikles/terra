@@ -1,37 +1,33 @@
 @charset "UTF-8";
 
-/* =========================================================
-   0.html (page-blocks) — адаптив
-   Подключать после main.scss
+@media (max-width : 1440px) {
+  .workflow__grid {
+    grid-template-columns: 797px minmax(0, 1fr);
+  }
+}//1440
 
-   Верхние отступы секций задаются общим классом .section
-   (120 / 90 / 70 / 80), в этом файле они не дублируются.
-   ========================================================= */
+@media only screen and (max-width : 1365px) {
 
-   /* ---------- 1365 ---------- */
+  .phero--about {
 
-   @media only screen and (max-width : 1365px) {
+  }
 
-    .phero--about {
+  .phero__info {
+    max-width: 500px;
+  }
 
-    }
+  .phero__title {
+    font-size: 48px;
+  }
 
-    .phero__info {
-      max-width: 500px;
-    }
+  .phero__card--contacts {
+    width: 600px;
+    height: 430px;
+  }
 
-    .phero__title {
-      font-size: 48px;
-    }
-
-    .phero__card--contacts {
-      width: 600px;
-      height: 430px;
-    }
-
-    .phero__card--projects {
-      width: 600px;
-    }
+  .phero__card--projects {
+    width: 600px;
+  }
 
 }//1365
 
@@ -160,7 +156,7 @@
   .benefits__inner {
     grid-template-columns: 1fr;
     gap: 20px;
-    padding-bottom: 50px;
+    
   }
 
   .benefits__grid {
@@ -549,8 +545,7 @@
   /* --- Страница «Контакты» --- */
 
   .phero--contacts {
-    height: auto;
-    margin-top: 80px;
+    height: auto;    
     padding-bottom: 80px;
   }
 
@@ -1074,7 +1069,7 @@
   .benefits__inner {
     display: block;
     min-height: 0;
-    padding: 0 15px 80px;
+    
   }
 
   .benefits__title {
@@ -1229,5 +1224,9 @@
     img {
       display: none;
     }
+  }
+  .benefits {
+    padding-bottom: 80px;
+    margin-top: 80px;
   }
 }//575
