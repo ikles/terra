@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>10. Проекты</title>
+  @@include('var/_styless.html')
+</head>
+<body>
+  @@include('var/_header.html')
+  <section class="phero phero--projects">
+    <div class="contain phero__contain">
+      <div class="breadcrumbs">
+        <ul>
+          <li><a href="">Главная</a></li>
+          <li>Проекты</li>
+        </ul>
+      </div>
+
+      <div class="phero__info phero__info--projects">
+        <ul class="phero__tags">
+          <li>геодезия</li>
+          <li>кадастр</li>
+          <li>право</li>
+        </ul>
+        <div class="h2 phero__title">Проекты</div>
+        <div class="subtitle _wh phero__subtitle">Объекты, задачи и результаты нашей работы.</div>
+        <a class="btn btn--blue phero__btn" href="">Посмотреть объекты <img class="phero__btn-icon phero__btn-icon--down" src="img/arrow-white.svg" alt=""></a>
+      </div>
+
+      <div class="phero__card phero__card--projects">
+        <div class="phero__card-text">От исходный данных и первых измерений до готовых материалов для заказчика.</div>
+        <div class="phero__steps">
+          <div class="phero__step"><span class="phero__step-num">01</span> <span class="phero__step-name">Объект</span></div>
+          <img class="phero__step-arrow" src="img/arrow-white.svg" alt="">
+          <div class="phero__step"><span class="phero__step-num">02</span> <span class="phero__step-name">Работы</span></div>
+          <img class="phero__step-arrow" src="img/arrow-white.svg" alt="">
+          <div class="phero__step"><span class="phero__step-num">03</span> <span class="phero__step-name">Результат</span></div>
+        </div>
+        <a class="btn phero__card-btn" href="">Обсудить ваш объект <i></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects section">
+    <div class="contain">
+      <div class="h2 projects__title">Наши проекты</div>
+      <div class="subtitle projects__subtitle">Пока это демонстрационный блок. Сюда можно добавить реальные объекты, фото и краткие результаты.</div>
+
+      <div class="projects__filters">
+        <a class="projects__filter active" href="">Все проекты</a>
+        <a class="projects__filter" href="">Геодезия</a>
+        <a class="projects__filter" href="">Изыскания</a>
+        <a class="projects__filter" href="">Юридическое сопровождение</a>
+        <a class="projects__filter" href="">Комплексные проекты</a>
+      </div>
+
+      @@include('var/_project.html')
+      @@include('var/_project.html')
+      @@include('var/_project.html')
+      @@include('var/_project.html')
+      @@include('var/_project.html')
+      @@include('var/_project.html')
+    </div>
+  </section>
+  @@include('var/_cta.html')
+  @@include('var/_footer.html')
+  @@include('var/_scripts.html')
+</body>
+</html>

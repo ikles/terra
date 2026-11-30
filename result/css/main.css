@@ -471,9 +471,17 @@ body {
   cursor: pointer;
   background: #ffffff;
   color: #2d2a2a; }
+  .btn i,
+  .btn img,
   .btn svg {
+    width: 20px;
+    height: 10px;
     flex: none;
     margin-left: 10px; }
+  .btn i {
+    background-image: url("../img/arrow-blue.svg");
+    background-repeat: no-repeat;
+    background-position: center; }
   .btn:hover {
     background: #e7eff3; }
 
@@ -482,6 +490,8 @@ body {
   color: #ffffff; }
   .btn--blue:hover {
     background: #0b4d6a; }
+  .btn--blue i {
+    background-image: url("../img/arrow-white.svg"); }
 
 /* Header */
 .head {
@@ -1477,17 +1487,16 @@ textarea {
   color: #ffffff; }
 
 .phero--contacts {
-  height: 626px;
+  min-height: 626px;
   background-image: url("../img/contacts-hero-bg.jpg"); }
 
 .phero--projects {
-  height: 474px;
-  margin-top: 120px;
+  min-height: 474px;
   background-image: url("../img/projects-hero-bg.jpg"); }
 
+.phero--reviews,
 .phero--about {
-  height: 626px;
-  background-image: url("../img/about-hero-bg.jpg"); }
+  min-height: 626px; }
 
 .phero__contain {
   position: relative;
@@ -1497,7 +1506,11 @@ textarea {
 .breadcrumbs ul {
   display: flex;
   align-items: center;
-  overflow-x: auto; }
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none; }
+  .breadcrumbs ul ::-webkit-scrollbar {
+    display: none; }
 
 .breadcrumbs li {
   display: flex;
@@ -1606,6 +1619,9 @@ textarea {
   width: 335px;
   height: 100%;
   background: rgba(14, 94, 129, 0.7); }
+
+.phero__card--services {
+  background-image: url("../img/services-photo.jpg"); }
 
 .phero__card--plain {
   top: 80px;
@@ -2109,6 +2125,14 @@ textarea {
   margin-left: 10px; }
 
 /* Department feature */
+.dept-feature__cards {
+  display: flex;
+  flex-direction: column;
+  gap: 40px; }
+  @media (max-width: 767px) {
+    .dept-feature__cards {
+      gap: 30px; } }
+
 .dept-feature__card {
   display: grid;
   grid-template-columns: 572px minmax(0, 1fr);
@@ -2120,14 +2144,13 @@ textarea {
 .dept-feature__media {
   position: relative;
   min-height: 830px; }
-
-.dept-feature__media > img {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover; }
+  .dept-feature__media > img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; }
 
 .dept-feature__media::after {
   content: "";
@@ -2136,7 +2159,7 @@ textarea {
   right: 0;
   bottom: 0;
   left: 0;
-  background: linear-gradient(180deg, rgba(14, 94, 129, 0) 45%, rgba(14, 94, 129, 0.75) 100%);
+  background: linear-gradient(180deg, rgba(0, 95, 136, 0.7) 29.46%, rgba(14, 94, 129, 0) 100%);
   pointer-events: none; }
 
 .dept-feature__info {
@@ -2191,6 +2214,14 @@ textarea {
   border-radius: 30px;
   background: #ffffff;
   color: #2d2a2a; }
+  .dept-feature__item:after {
+    content: "";
+    display: block;
+    flex: none;
+    width: 18px;
+    height: 10px;
+    margin-left: auto;
+    background: url("../img/arrow-blue.svg") no-repeat center; }
 
 .dept-feature__item:hover {
   background: #f4f8fa;
@@ -2216,12 +2247,6 @@ textarea {
   font-size: 16px;
   font-weight: 500;
   line-height: 1.5; }
-
-.dept-feature__arrow {
-  flex: none;
-  width: 18px;
-  height: auto;
-  margin-left: auto; }
 
 /* Workflow */
 .workflow__badge {
@@ -3283,6 +3308,7 @@ textarea {
 
 /* ---------- 1199 ---------- */
 @media only screen and (max-width: 1199px) {
+  .phero--reviews,
   .phero--contacts,
   .phero--about {
     height: 540px; }
@@ -3344,7 +3370,7 @@ textarea {
     width: 100%; }
   .dept-feature__item-text {
     width: 100%; }
-  .dept-feature__arrow {
+  .dept-feature__item:after {
     margin-left: auto; }
   .workflow__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -3365,8 +3391,8 @@ textarea {
 
 /* ---------- 991 ---------- */
 @media only screen and (max-width: 991px) {
+  .phero--reviews,
   .phero--contacts,
-  .phero--projects,
   .phero--about {
     height: auto;
     padding-bottom: 50px; }
@@ -3458,7 +3484,9 @@ textarea {
   .gro__wide {
     grid-template-columns: 1fr; }
   .gro__bottom-cards {
-    grid-template-columns: 1fr; } }
+    grid-template-columns: 1fr; }
+  .phero--projects {
+    padding-bottom: 40px; } }
 
 /* ---------- 767 ---------- */
 @media only screen and (max-width: 767px) {
@@ -3615,6 +3643,8 @@ textarea {
     height: 240px;
     border-radius: 16px 16px 0 0;
     background: #0e5e81 url("../img/contacts-photo.jpg") center center/cover no-repeat; }
+  .phero__card--services:before {
+    background-image: url("../img/services-photo.jpg"); }
   .phero__badge {
     font-size: 14px; }
   .phero__list {
@@ -3631,7 +3661,6 @@ textarea {
   /* --- Страница «Проекты» --- */
   .phero--projects {
     height: auto;
-    margin-top: 80px;
     padding-bottom: 80px; }
   .phero__info--projects {
     margin-top: 40px; }
@@ -3680,10 +3709,12 @@ textarea {
     margin-top: 13px;
     font-size: 20px; }
   /* --- Страница «О компании» --- */
+  .phero--reviews,
   .phero--about {
     height: auto;
-    padding-bottom: 80px;
-    background-image: url("../img/mob-about-hero.jpg"); }
+    padding-bottom: 80px; }
+  .phero--reviews {
+    background-image: none; }
   .phero__card--plain {
     position: static;
     width: 100%;
@@ -3845,7 +3876,7 @@ textarea {
     width: auto;
     padding-right: 42px;
     font-size: 12px; }
-  .dept-feature__arrow {
+  .dept-feature__item:after {
     position: absolute;
     top: 104px;
     right: 20px;

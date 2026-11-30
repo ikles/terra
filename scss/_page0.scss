@@ -8,30 +8,30 @@
    (120 / 90 / 70 / 80), в этом файле они не дублируются.
    ========================================================= */
 
-/* ---------- 1365 ---------- */
+   /* ---------- 1365 ---------- */
 
-@media only screen and (max-width : 1365px) {
+   @media only screen and (max-width : 1365px) {
 
-  .phero--about {
-    
-  }
+    .phero--about {
 
-  .phero__info {
-    max-width: 500px;
-  }
+    }
 
-  .phero__title {
-    font-size: 48px;
-  }
+    .phero__info {
+      max-width: 500px;
+    }
 
-  .phero__card--contacts {
-    width: 600px;
-    height: 430px;
-  }
+    .phero__title {
+      font-size: 48px;
+    }
 
-  .phero__card--projects {
-    width: 600px;
-  }
+    .phero__card--contacts {
+      width: 600px;
+      height: 430px;
+    }
+
+    .phero__card--projects {
+      width: 600px;
+    }
 
 }//1365
 
@@ -40,8 +40,8 @@
 
 @media only screen and (max-width : 1199px) {
 
-  
 
+  .phero--reviews,
   .phero--contacts,
   .phero--about {
     height: 540px;
@@ -145,7 +145,7 @@
     width: 100%;
   }
 
-  .dept-feature__arrow {
+  .dept-feature__item:after {
     margin-left: auto;
   }
 
@@ -185,9 +185,8 @@
 /* ---------- 991 ---------- */
 
 @media only screen and (max-width : 991px) {
-
-  .phero--contacts,
-  .phero--projects,
+  .phero--reviews,
+  .phero--contacts,  
   .phero--about {
     height: auto;    
     padding-bottom: 50px;
@@ -351,7 +350,9 @@
   .gro__bottom-cards {
     grid-template-columns: 1fr;
   }
-
+  .phero--projects {
+    padding-bottom: 40px;
+  }
 }//991
 
 
@@ -613,6 +614,11 @@
     border-radius: 16px 16px 0 0;
     background: #0e5e81 url("../img/contacts-photo.jpg") center center / cover no-repeat;
   }
+  .phero__card--services {
+    &:before {
+      background-image: url('../img/services-photo.jpg');      
+    }
+  }
 
   .phero__badge {
     font-size: 14px;
@@ -638,8 +644,7 @@
   /* --- Страница «Проекты» --- */
 
   .phero--projects {
-    height: auto;
-    margin-top: 80px;
+    height: auto;    
     padding-bottom: 80px;
   }
 
@@ -719,11 +724,14 @@
   }
 
   /* --- Страница «О компании» --- */
-
+  .phero--reviews,
   .phero--about {
     height: auto;    
-    padding-bottom: 80px;
-    background-image: url("../img/mob-about-hero.jpg");
+    padding-bottom: 80px;    
+  }
+
+  .phero--reviews {
+    background-image: none;
   }
 
   .phero__card--plain {
@@ -988,7 +996,7 @@
     font-size: 12px;
   }
 
-  .dept-feature__arrow {
+  .dept-feature__item:after {
     position: absolute;
     top: 104px;
     right: 20px;
