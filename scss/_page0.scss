@@ -349,6 +349,10 @@
   .phero--projects {
     padding-bottom: 40px;
   }
+  .phero__card.hero__aside--img {
+    max-width: 100%;
+    padding: 0;
+  }
 }//991
 
 
@@ -409,7 +413,9 @@
   .gro__media {
     height: 200px;
   }
-
+  .error404 {
+    padding-top: 40px;
+  }
 }//767
 
 
@@ -1228,5 +1234,11 @@
   .benefits {
     padding-bottom: 80px;
     margin-top: 80px;
+  }
+  .phero__card.hero__aside--img {
+    .hero__note {
+      margin-top: 0;
+    }
+    
   }
 }//575

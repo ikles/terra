@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>12. Страница услуги</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
+  <link rel="stylesheet" href="css/slick.css">
+  <link rel="stylesheet" href="css/select2.min.css">
+  <link rel="stylesheet" href="css/jquery.fancybox.min.css">
+  <link rel="stylesheet" href="css/main.css">  
+</head>
+<body>
+  <header class="head">
+  <div class="head__top">
+    <nav class="head__nav">
+      <a class="active" href="">Главная</a>
+      <a href="#">О компании</a>
+      <a href="#">Услуги</a>
+      <a href="#">Проекты</a>
+      <a href="#">Отзывы</a>
+      <a href="#">Контакты</a>
+    </nav>
+  </div>
+  <div class="head__main">
+    <div class="contain head__contain">
+      <div class="head__contacts">
+        <div class="head__phones">
+          <a class="head__phone" href="tel:+74822476565">
+            <svg class="head__phone-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6.7 3.6h2.2c.5 0 .9.3 1.1.8l1.2 3c.2.4.1.9-.2 1.2L9.4 10.2a13.2 13.2 0 0 0 4.4 4.4l1.6-1.6c.3-.3.8-.4 1.2-.2l3 1.2c.5.2.8.6.8 1.1v2.2c0 1-.8 1.9-1.9 1.9C10 19.2 4.8 14 4.8 5.5c0-1 .9-1.9 1.9-1.9Z" stroke="#0e5e81" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            <span class="head__phone-txt">+7 (4822) 47-65-65</span>
+          </a>
+          <a class="head__phone" href="tel:+79806361711">
+            <svg class="head__phone-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6.7 3.6h2.2c.5 0 .9.3 1.1.8l1.2 3c.2.4.1.9-.2 1.2L9.4 10.2a13.2 13.2 0 0 0 4.4 4.4l1.6-1.6c.3-.3.8-.4 1.2-.2l3 1.2c.5.2.8.6.8 1.1v2.2c0 1-.8 1.9-1.9 1.9C10 19.2 4.8 14 4.8 5.5c0-1 .9-1.9 1.9-1.9Z" stroke="#0e5e81" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            <span class="head__phone-txt">+7 (980) 636-17-11</span>
+          </a>
+        </div>
+        <ul class="head__socials">
+          <li class="head__social-item">
+            <a class="head__social" href="#">
+              <img src="img/social-vk.svg" alt="" width="42" height="42">
+            </a>
+          </li>
+          <li class="head__social-item">
+            <a class="head__social" href="#">
+              <img src="img/social-tg.svg" alt="" width="42" height="42">
+            </a>
+          </li>
+          <li class="head__social-item">
+            <a class="head__social" href="#">
+              <img src="img/social-wa.svg" alt="" width="42" height="42">
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <a class="head__logo" href="./index.html">
+        <img src="img/logo.svg" alt="">
+      </a>
+
+      <div class="head__cta">
+        <div class="head__cta-note">Прием по записи</div>
+        <a class="head__cta-btn btn btn--blue" href="#">Оставить заявку</a>
+      </div>
+      <div class="burger__w">
+        <span class="burger"></span>  
+      </div>
+    </div>
+  </div>
+
+  <div class="head__services">
+    <div class="head__services-inner">
+      <nav class="head__services-list">
+        <li class="active">
+          <a  href="#">Геодезический</a>
+          <i class="head__service-icon"></i>
+        </li>
+        <li>
+          <a  href="#">Кадастровый</a>
+          <i class="head__service-icon"></i>
+        </li>
+        <li>
+          <a  href="#">Отдел изысканий</a>
+          <i class="head__service-icon"></i>
+        </li>
+        <li>
+          <a  href="#">Юридический</a>
+          <i class="head__service-icon"></i>
+        </li>
+      </nav>
+    </div>
+  </div>  
+</header>
+  <section class="phero phero--contacts">
+    <div class="contain phero__contain">
+     <div class="breadcrumbs">
+      <ul>
+        <li><a href="">Главная</a></li>
+        <li><a href="">Услуги</a></li>
+        <li><a href="">Геодезический отдел</a></li>
+        <li>Вынос ГРО</li>
+      </ul>
+    </div>
+
+    <div class="phero__info">
+      <div class="h2 phero__title">Вынос ГРО</div>
+      <div class="h3 _wh">Создание геодезической разбивочной основыВынос ГРО</div>
+      <div class="subtitle _wh phero__subtitle">Закрепляем опорные пункты на строительной площадке, определяем координаты и высоты, готовим документы для передачи основы подрядчику.</div>
+    </div>
+
+    <div class="phero__card phero__card--contacts phero__card--services">
+      <div class="phero__badge">TERRA</div>
+      <ul class="phero__list">
+        <li>геодезия</li>
+        <li>кадастр</li>
+        <li>право</li>
+      </ul>
+      <div class="phero__note">Официальный договор, понятные сроки и сопровождение до результата.</div>
+    </div>
+  </div>
+</section>
+
+<section class="workflow section">
+  <div class="contain">
+    <div class="workflow__badge">Что мы делаем</div>
+    <div class="h2 workflow__title">Состав работ</div>
+
+    <div class="workflow__grid">
+      <div class="workflow__steps">
+        <div class="workflow__step">
+          <div class="workflow__num">1</div>
+          <div class="workflow__step-body">
+            <div class="workflow__step-title">Анализ проекта и исходных пунктов</div>
+            <div class="workflow__step-text">Изучаем проектную документацию, систему координат и высот, проверяем исходные геодезические пункты.</div>
+          </div>
+        </div>
+
+        <div class="workflow__step">
+          <div class="workflow__num">2</div>
+          <div class="workflow__step-body">
+            <div class="workflow__step-title">Выбор мест и способа закрепления</div>
+            <div class="workflow__step-text">Согласовываем расположение пунктов с учётом сохранности и вне зоны деформационного влияния строительства.</div>
+          </div>
+        </div>
+
+        <div class="workflow__step">
+          <div class="workflow__num">3</div>
+          <div class="workflow__step-body">
+            <div class="workflow__step-title">Установка знаков и геодезические измерения</div>
+            <div class="workflow__step-text">Закрепляем пункты — марки, столбы и другие знаки. Выполняем измерения современным оборудованием.</div>
+          </div>
+        </div>
+
+        <div class="workflow__step">
+          <div class="workflow__num">4</div>
+          <div class="workflow__step-body">
+            <div class="workflow__step-title">Расчёт координат, отметок и контроль точности</div>
+            <div class="workflow__step-text">Обрабатываем измерения, выполняем контроль и увязку.</div>
+          </div>
+        </div>
+
+        <div class="workflow__step">
+          <div class="workflow__num">5</div>
+          <div class="workflow__step-body">
+            <div class="workflow__step-title">Схемы, каталог и передача по акту</div>
+            <div class="workflow__step-text">Готовим каталог координат и высот, схемы и абрисы, передаём ГРО по акту.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="workflow__result">
+        <div class="workflow__result-title">Основа для стройки</div>
+        <div class="workflow__result-text">Единые координаты и высотные отметки для выноса осей, разбивки инженерных сетей и контроля строительства.</div>
+        <a class="btn workflow__btn" href="">Обсудить задачу</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="benefits section">
+  <div class="contain benefits__inner">
+    <div class="h2 benefits__title">Что получает заказчик</div>
+    <div class="benefits__grid">
+      <div class="benefit">
+        <img class="benefit__icon" src="img/benefit-1.svg" alt="">
+        <div class="benefit__text">Закреплённые<br>пункты</div>
+      </div>
+      <div class="benefit">
+        <img class="benefit__icon" src="img/benefit-2.svg" alt="">
+        <div class="benefit__text">Координаты<br>и отметки</div>
+      </div>
+      <div class="benefit">
+        <img class="benefit__icon" src="img/benefit-3.svg" alt="">
+        <div class="benefit__text">Схемы<br>и абрисы</div>
+      </div>
+      <div class="benefit">
+        <img class="benefit__icon" src="img/benefit-4.svg" alt="">
+        <div class="benefit__text">Акт<br>передачи</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gro section">
+  <div class="contain">
+    <div class="gro__top">
+      <div class="h2 gro__title">Зачем нужна ГРО</div>
+      <div class="gro__top-grid">
+        <div class="gro__media">
+          <img src="img/gro-photo.jpg" alt="">
+        </div>
+        <div class="gro__text">ГРО — сеть закреплённых пунктов с известными координатами и высотами. От неё выполняют разбивку зданий, сооружений и инженерных сетей, передают отметки и контролируют геометрию строительства.<br>Проверяем исходные данные, систему координат и высот, состояние имеющихся пунктов. Схему сети и методы измерений выбираем по проекту и требуемой точности. Пункты размещаем с учётом сохранности и вне зоны деформационного влияния строительства.</div>
+      </div>
+    </div>
+
+    <div class="gro__section">
+      <div class="h2 gro__title">Как закрепляем пункты</div>
+      <div class="gro__cards">
+        <div class="gro-card">
+          <div class="gro-card__head">
+            <img class="gro-card__icon" src="img/gro-icon-1.svg" alt="">
+            <div class="gro-card__title">Марки и закладные</div>
+          </div>
+          <div class="gro-card__text">Светоотражающие марки и металлические центры на устойчивых конструкциях. Учитываем видимость, сохранность и условия измерений.</div>
+        </div>
+
+        <div class="gro-card">
+          <div class="gro-card__head">
+            <img class="gro-card__icon" src="img/gro-icon-2.svg" alt="">
+            <div class="gro-card__title">Забетонированные столбы</div>
+          </div>
+          <div class="gro-card__text">Долговременные грунтовые пункты с металлическим центром. Конструкцию и глубину закрепления выбираем с учётом грунтов, промерзания и условий площадки.</div>
+        </div>
+
+        <div class="gro-card">
+          <div class="gro-card__head">
+            <img class="gro-card__icon" src="img/gro-icon-3.svg" alt="">
+            <div class="gro-card__title">Принудительное центрирование</div>
+          </div>
+          <div class="gro-card__text">Пункт с узлом для повторной установки прибора или отражателя над одним центром. Для регулярных измерений и высокой повторяемости установки.</div>
+        </div>
+      </div>
+
+      <div class="gro__note">Типы знаков, места и способы закрепления предусматриваем в ППГР.</div>
+
+      <div class="gro__wide">
+        <div class="gro-wide-card">
+          <div class="gro-wide-card__head">
+            <img class="gro-card__icon" src="img/gro-icon-4.svg" alt="">
+            <div class="gro-wide-card__title">Передача по акту</div>
+          </div>
+          <div class="gro-wide-card__text">Подготавливаем каталог координат и высот, схему и абрисы пунктов. Оформляем комплект для приёмки-передачи ГРО заказчиком подрядчику. Переданные знаки сохраняют на весь период строительства.</div>
+          <a class="gro-wide-card__link" href="">СП 126.13330.2017, пп. 4.12–4.13</a>
+        </div>
+
+        <div class="gro-wide-card">
+          <div class="gro-wide-card__head">
+            <img class="gro-card__icon" src="img/gro-icon-5.svg" alt="">
+            <div class="gro-wide-card__title">Сезонный контроль</div>
+          </div>
+          <div class="gro-wide-card__text">Сохранность и устойчивость используемых знаков проверяют не реже <b class="gro-wide-card__accent">двух раз в год</b>: в весенний и осенне-зимний периоды при стабильном состоянии грунтов. Выполняем повторные измерения и при необходимости восстановление пунктов.</div>
+          <a class="gro-wide-card__link" href="">СП 126.13330.2017, п. 4.13</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="gro__section">
+      <div class="h2 gro__title">Как закрепляем пункты</div>
+      <div class="gro__bottom-cards">
+        <div class="gro-bottom-card">
+          <img class="gro-bottom-card__icon" src="img/icon-geo-4.svg" alt="">
+          <div class="gro-bottom-card__body">
+            <div class="gro-bottom-card__title">Геодезический<br>контроль</div>
+            <a class="gro-bottom-card__link" href="">Подробнее <i></i></a>
+          </div>
+        </div>
+
+        <div class="gro-bottom-card">
+          <img class="gro-bottom-card__icon" src="img/icon-geo-1.svg" alt="">
+          <div class="gro-bottom-card__body">
+            <div class="gro-bottom-card__title">Исполнительные<br>съёмки</div>
+            <a class="gro-bottom-card__link" href="">Подробнее <i></i></a>
+          </div>
+        </div>
+
+        <div class="gro-bottom-card">
+          <img class="gro-bottom-card__icon" src="img/icon-geo-5.svg" alt="">
+          <div class="gro-bottom-card__body">
+            <div class="gro-bottom-card__title">Подсчёт<br>объёмов</div>
+            <a class="gro-bottom-card__link" href="">Подробнее <i></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section cta" id="contacts">
+  <div class="contain">
+    <div class="cta__card">
+      <div class="cta__info">
+        <div class="cta__title h2">Нужна помощь или консультация?</div>
+        <div class="subtitle cta__subtitle">Оставьте заявку — свяжемся с вами и предложим оптимальное решение.</div>
+        <div class="cta__chips">
+          <div class="cta__chip">                        
+            Консультация по задаче
+          </div>
+          <div class="cta__chip">                        
+            Анализ ситуации
+          </div>
+          <div class="cta__chip">                        
+            Понятные сроки
+          </div>
+        </div>
+      </div>
+      <form class="cta__form form">
+        <div class="form__row">
+          <input type="text" name="name" placeholder="Ваше имя" required>
+          <input type="tel" name="phone" placeholder="Телефон" required>
+        </div>
+        <textarea name="message" placeholder="Кратко опишите задачу" ></textarea>
+        <button class="form__submit btn" type="submit">Отправить заявку</button>
+        <label class="form__check">
+          <input class="form__check-input" type="checkbox" name="agree" checked required>
+          <span class="form__check-text">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a>.</span>
+        </label>                    
+      </form>
+    </div>
+  </div>
+</section>
+<footer class="foot">
+  <div class="contain foot__contain">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <a class="foot__logo" href="./index.html">
+          <img src="img/logo-light.svg" alt="">
+        </a>
+        <div class="foot__desc">Комплексные решения в сфере геодезии, кадастра, изысканий и права в Твери и Тверской области.</div>
+        <ul class="foot__socials">
+          <li class="foot__social-item">
+            <a class="foot__social" href="#">
+              <img src="img/social-vk.svg" alt="">
+            </a>
+          </li>
+          <li class="foot__social-item">
+            <a class="foot__social" href="#">
+              <img src="img/social-tg.svg" alt="">
+            </a>
+          </li>
+          <li class="foot__social-item">
+            <a class="foot__social" href="#">
+              <img src="img/social-wa.svg" alt="">
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <div class="foot__col-title">Отделы</div>
+        <ul class="foot__list">
+          <li><a href="#">Геодезический отдел</a></li>
+          <li><a href="#">Кадастровый отдел</a></li>
+          <li><a href="#">Отдел изысканий</a></li>
+          <li><a href="#">Юридический отдел</a></li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <div class="foot__col-title">Компания</div>
+        <ul class="foot__list">
+          <li><a href="#">О компании</a></li>
+          <li><a href="#">Проекты</a></li>
+          <li><a href="#">Отзывы</a></li>
+          <li><a href="#">Контакты</a></li>
+        </ul>
+      </div>
+
+      <div class="foot__col foot__col--contacts">
+        <div class="foot__col-title foot__col-title--contacts">Контакты</div>
+        <ul class="foot__list">
+          <li>
+            <a href="tel:+74822734360">+7 (4822) 73-43-60</a>
+          </li>
+          <li>
+            <a href="mailto:info@terratver.ru">info@terratver.ru</a>
+          </li>
+          <li>
+            <div class="foot__address">г. Тверь, ул. Московская, д. 1, пом. XVI, офис 2</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot__bottom">
+      <div class="foot__copy">© 2017–2026 ТЕРРА. Все права защищены.</div>
+      <a class="foot__policy" href="#">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>  
+<script src="js/slick.min.js"></script>
+<script src="js/select2.min.js"></script>
+<script src="js/jquery.fancybox.min.js"></script>
+<script src="js/common.js"></script>
+</body>
+</html>

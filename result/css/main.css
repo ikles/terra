@@ -442,7 +442,7 @@ body {
 .h2 {
   font-size: 48px;
   font-weight: 700;
-  line-height: 1;
+  line-height: 1.3;
   text-transform: uppercase;
   margin-bottom: 20px; }
 
@@ -495,6 +495,10 @@ body {
     background-position: center; }
   .btn:hover {
     background: #e7eff3; }
+  .btn i.prev {
+    background-image: url("../img/arrow-left-white.svg");
+    margin-right: 10px;
+    margin-left: 0; }
 
 .btn--blue {
   background: #0e5e81;
@@ -1493,10 +1497,8 @@ textarea {
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
-  color: #ffffff; }
-
-.phero--contacts {
-  min-height: 626px;
+  color: #ffffff;
+  padding-bottom: 80px;
   background-image: url("../img/contacts-hero-bg.jpg"); }
 
 .phero--projects {
@@ -1529,9 +1531,23 @@ textarea {
   font-weight: 500;
   line-height: 1;
   white-space: nowrap; }
+  .breadcrumbs li:last-child {
+    color: rgba(255, 255, 255, 0.7); }
+  .breadcrumbs li a {
+    color: #ffffff; }
+    .breadcrumbs li a:hover {
+      color: #b7ceda;
+      text-decoration: none; }
 
 .breadcrumbs .cpadding {
   padding-right: 0; }
+
+.breadcrumbs._inv li {
+  color: var(--txt); }
+  .breadcrumbs._inv li a {
+    color: var(--txt); }
+  .breadcrumbs._inv li + li:before {
+    background: var(--c1); }
 
 .breadcrumbs li + li::before {
   content: "";
@@ -1540,16 +1556,6 @@ textarea {
   height: 18px;
   margin: 0 11px;
   background: #ffffff; }
-
-.breadcrumbs li:last-child {
-  color: rgba(255, 255, 255, 0.7); }
-
-.breadcrumbs a {
-  color: #ffffff; }
-
-.breadcrumbs a:hover {
-  color: #b7ceda;
-  text-decoration: none; }
 
 .phero__info {
   position: relative;
@@ -1624,7 +1630,7 @@ textarea {
   display: flex;
   flex-direction: column;
   padding: 50px 30px;
-  background: #0e5e81 url("../img/contacts-photo.jpg") center center/cover no-repeat; }
+  background: #0e5e81; }
 
 .phero__card--contacts::before {
   content: "";
@@ -2583,17 +2589,21 @@ textarea {
 
 /* 404 */
 .error404 {
-  padding-bottom: 120px; }
+  padding-top: 64px; }
 
 .error404__inner {
-  max-width: 967px;
   text-align: center; }
 
 .error404__img {
   display: block;
   width: 100%;
   height: auto;
-  margin: 0 auto; }
+  margin: 0 auto;
+  max-width: 967px;
+  margin-top: 30px; }
+  @media (max-width: 767px) {
+    .error404__img {
+      margin-top: 40px; } }
 
 .error404__title {
   margin-bottom: 0;
@@ -3084,7 +3094,6 @@ textarea {
   .h2 {
     margin-bottom: 10px;
     font-size: 22px;
-    line-height: 1;
     text-transform: none; }
   .txt {
     font-size: 12px;
@@ -3503,7 +3512,10 @@ textarea {
   .gro__bottom-cards {
     grid-template-columns: 1fr; }
   .phero--projects {
-    padding-bottom: 40px; } }
+    padding-bottom: 40px; }
+  .phero__card.hero__aside--img {
+    max-width: 100%;
+    padding: 0; } }
 
 /* ---------- 767 ---------- */
 @media only screen and (max-width: 767px) {
@@ -3534,7 +3546,9 @@ textarea {
   .benefit__text {
     font-size: 16px; }
   .gro__media {
-    height: 200px; } }
+    height: 200px; }
+  .error404 {
+    padding-top: 40px; } }
 
 /* ---------- 575 (мобильный макет из Figma) ---------- */
 @media only screen and (max-width: 575px) {
@@ -4035,7 +4049,9 @@ textarea {
     display: none; }
   .benefits {
     padding-bottom: 80px;
-    margin-top: 80px; } }
+    margin-top: 80px; }
+  .phero__card.hero__aside--img .hero__note {
+    margin-top: 0; } }
 
 @media (max-width: 1440px) {
   /*.hero__main {
@@ -4054,3 +4070,7 @@ textarea {
 
 ._wh {
   color: #FFF; }
+
+.w100 {
+  max-width: 100%;
+  width: 100%; }

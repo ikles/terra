@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>13. 404</title>
+  @@include('var/_styless.html')
+</head>
+<body>
+  @@include('var/_header.html')
+  
+  <section class="error404">
+    <div class="contain error404__inner">
+      <div class="breadcrumbs _inv">
+        <ul>
+          <li><a href="">Главная</a></li>
+          <li>Контакты</li>
+        </ul>
+      </div>
+      <img class="error404__img" src="img/404-img.png" alt="">
+      <div class="h2 error404__title">Страница не найдена</div>
+      <div class="error404__text">Запрашиваемой страницы не существует. Возможно, она была удалена или в запросе <br> был указан неверный адрес страницы.</div>
+      <a class="btn btn--blue error404__btn" href="">
+        
+        <i class="prev"></i>
+      На главную</a>
+    </div>
+  </section>
+  
+  @@include('var/_footer.html')
+  @@include('var/_scripts.html')
+</body>
+</html>

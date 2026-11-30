@@ -128,7 +128,7 @@ body {
 .h2 {
   font-size: 48px;
   font-weight: 700;
-  line-height: 1;
+  line-height: 1.3;
   text-transform: uppercase;
   margin-bottom: 20px;
 }
@@ -186,6 +186,11 @@ body {
   }
   &:hover {
     background: #e7eff3;
+  }
+  i.prev {
+    background-image: url('../img/arrow-left-white.svg');
+    margin-right: 10px;
+    margin-left: 0;
   }
 }
 
@@ -1410,10 +1415,7 @@ textarea {
   background-repeat: no-repeat;
   background-size: cover;
   color: #ffffff;
-}
-
-.phero--contacts {
-  min-height: 626px;  
+  padding-bottom: 80px;
   background-image: url("../img/contacts-hero-bg.jpg");
 }
 
@@ -1453,9 +1455,33 @@ textarea {
     font-weight: 500;
     line-height: 1;
     white-space: nowrap;
+    &:last-child {
+      color: rgba(255, 255, 255, 0.7);
+    }
+    a {
+      color: #ffffff;
+      &:hover {
+        color: #b7ceda;
+        text-decoration: none;
+      }
+    }
+
   }
   .cpadding {
     padding-right: 0;
+  }  
+  &._inv {
+    li {
+      color: var(--txt);
+      a {        
+        color: var(--txt);
+      }
+      + li {
+        &:before {
+          background: var(--c1);
+        }  
+      }
+    }
   }
 }
 
@@ -1469,18 +1495,9 @@ textarea {
   background: #ffffff;
 }
 
-.breadcrumbs li:last-child {
-  color: rgba(255, 255, 255, 0.7);
-}
 
-.breadcrumbs a {
-  color: #ffffff;
-}
 
-.breadcrumbs a:hover {
-  color: #b7ceda;
-  text-decoration: none;
-}
+
 
 .phero__info {
   position: relative;
@@ -1570,7 +1587,7 @@ textarea {
   display: flex;
   flex-direction: column;
   padding: 50px 30px;
-  background: #0e5e81 url("../img/contacts-photo.jpg") center center / cover no-repeat;
+  background: #0e5e81;
 }
 
 .phero__card--contacts::before {
@@ -2718,11 +2735,12 @@ textarea {
 /* 404 */
 
 .error404 {
-  padding-bottom: 120px;
+  padding-top: 64px;  
+  
 }
 
 .error404__inner {
-  max-width: 967px;
+
   text-align: center;
 }
 
@@ -2731,6 +2749,11 @@ textarea {
   width: 100%;
   height: auto;
   margin: 0 auto;
+  max-width: 967px;
+  margin-top: 30px;
+  @media (max-width : 767px) {
+    margin-top: 40px;
+  }
 }
 
 .error404__title {
@@ -2766,4 +2789,9 @@ textarea {
 
 ._wh {
   color: #FFF;
+}
+
+.w100 {
+  max-width: 100%;
+  width: 100%;
 }
