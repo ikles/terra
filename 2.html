@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>2. Геодезический отдел</title>
+  @@include('var/_styless.html')
+</head>
+<body>
+  @@include('var/_header.html')
+  <section class="hero hero--dark">
+    <div  class="breadcrumbs">
+      <div class="cpadding">
+        <ul>
+          <li><a href="">Главная</a></li>
+          <li><a href="">Отделы</a></li>        
+          <li>Геодезический отдел</li>          
+        </ul>
+      </div>
+    </div>
+    <div class="contain">
+      <div class="hero__top">
+        <div class="hero__main">
+          <h1 class="hero__title">Геодезический отдел</h1>
+          <div class="subtitle _wh">Геодезическое сопровождение строительства: разбивка, исполнительные съёмки, контроль, ГРО и подсчёт объёмов.</div>
+          <div class="hero__actions">
+            <a class="hero__btn btn btn--blue" href="#">Получить консультацию</a>
+            <a class="hero__btn btn " href="#">Смотреть отделы</a>
+          </div>
+        </div>
+        <div class="hero__aside--img">
+          <img src="./img/hero__aside--img.jpg" alt="">
+          <div class="hero__aside">
+            <div class="hero__badge">            
+              <span class="hero__badge-txt">TERRA</span>
+            </div>
+            <ul class="hero__list">
+              <li class="hero__list-item">геодезия</li>
+              <li class="hero__list-item">кадастр</li>
+              <li class="hero__list-item">право</li>
+            </ul>
+            <div class="subtitle _wh hero__note">Официальный договор, понятные сроки и сопровождение до результата.</div>
+          </div>
+        </div>
+      </div>
+
+      @@include('var/_hero__cards.html')
+    </div>
+  </section>
+
+  <section class="dirs section">
+    <div class="contain">
+      <div class="h2 dirs__title">Направления работы</div>
+      <div class="subtitle">Укрупнённые направления отдела без лишней перегрузки страницами.</div>
+
+      <div class="dirs__grid">
+
+
+        @@include('var/_dir.html',{
+          "img":"img/icon-geo-1.svg",
+          "title":"Исполнительные<br>съёмки",
+          "text":"Исполнительные съёмки конструкций, элементов зданий, инженерных сетей и выполненных строительно-монтажных работ."
+        })
+
+        @@include('var/_dir.html',{
+          "img":"img/icon-geo-2.svg",
+          "title":"Разбивочные<br>работы",
+          "text":"Вынос проектных решений в натуру: оси, точки, контуры, отметки, элементы зданий и сооружений."
+        })
+
+        @@include('var/_dir.html',{
+          "img":"img/icon-geo-3.svg",
+          "title":"Геодезическая разбивочная<br>основа",
+          "text":"Создание, восстановление и контроль пунктов ГРО для строительства и дальнейшего геодезического сопровождения."
+        })
+
+        @@include('var/_dir.html',{
+          "img":"img/icon-geo-4.svg",
+          "title":"Геодезический<br>контроль",
+          "text":"Контроль положения конструкций, отметок, вертикальности, отклонений и соответствия проекту."
+        })
+
+        @@include('var/_dir.html',{
+          "img":"img/icon-geo-5.svg",
+          "title":"Подсчёт объёмов земляных<br>работ",
+          "text":"Расчёт объёмов выемки, насыпи, котлованов, траншей, планировки и перемещения грунта."
+        })
+
+        @@include('var/_dir.html',{
+          "img":"img/icon-geo-6.svg",
+          "title":"Вынос осей",
+          "text":"Вынос осей и проектных точек для строительно-монтажных работ."
+        })
+      </div>
+    </div>
+  </section>
+
+  <section class="situations section">
+    <div class="contain situations__grid">
+      <div class="situations__card">
+        <div class="situations__badge">Когда обращаться</div>
+        <div class="h2 situations__title">Типовые ситуации</div>
+        <ul class="checklist situations__list">
+          <li>на объекте нужно вынести оси или отметки</li>
+          <li>подрядчику нужна исполнительная схема</li>
+          <li>требуется контроль положения конструкций</li>
+          <li>нужно посчитать грунт по фактическим съёмкам</li>
+        </ul>
+        <div class="situations__result">
+          <div class="situations__result-title">Что на выходе</div>
+          <div class="situations__result-text">Понятные материалы, документы или рекомендации по задаче. Формат результата согласуем заранее — под клиента, проектировщика, подрядчика или орган, куда будут подаваться документы.</div>
+        </div>
+      </div>
+      <div class="situations__media">
+        <img src="img/situations-photo.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="related section">
+    <div class="contain">
+      <div class="h2 related__title">Связанные отделы</div>
+
+      <div class="related__grid">
+        <div class="related-card">
+          <div class="related-card__media">
+            <img src="img/dept-cad-2.jpg" alt="">
+          </div>
+          <div class="related-card__name">Кадастровый отдел</div>
+          <div class="related-card__desc">Кадастровые и градостроительные работы по земельным участкам, зданиям, помещениям и объектам недвижимости.</div>
+          <a class="related-card__link" href="">Подробнее <img class="related-card__arrow" src="img/arrow-white.svg" alt=""></a>
+        </div>
+
+        <div class="related-card">
+          <div class="related-card__media">
+            <img src="img/dept-survey-2.jpg" alt="">
+          </div>
+          <div class="related-card__name">Отдел изысканий</div>
+          <div class="related-card__desc">Топографические съёмки и инженерно-геодезические изыскания для проектирования, строительства, подключения коммуникаций и ввода объектов.</div>
+          <a class="related-card__link" href="">Подробнее <img class="related-card__arrow" src="img/arrow-white.svg" alt=""></a>
+        </div>
+
+        <div class="related-card">
+          <div class="related-card__media">
+            <img src="img/dept-law-2.jpg" alt="">
+          </div>
+          <div class="related-card__name">Юридический отдел</div>
+          <div class="related-card__desc">Юридическое сопровождение недвижимости, земельных вопросов, сделок, споров и взаимодействия с государственными органами.</div>
+          <a class="related-card__link" href="">Подробнее <img class="related-card__arrow" src="img/arrow-white.svg" alt=""></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  @@include('var/_cta.html')
+  @@include('var/_footer.html')
+  @@include('var/_scripts.html')
+</body>
+</html>

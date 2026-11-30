@@ -5,64 +5,63 @@
    Подключать после main.scss
    ========================================================= */
 
-/* ---------- 1365 ---------- */
+   /* ---------- 1365 ---------- */
 
-@media only screen and (max-width : 1365px) {
+   @media only screen and (max-width : 1365px) {
+    .hero {
+      padding: 70px 0 100px;
+    }
 
-  .hero {
-    padding: 70px 0 100px;
-  }
+    .hero__main {
+      padding: 40px;
+    }
 
-  .hero__main {
-    padding: 40px;
-  }
+    .hero__title {
+      font-size: 46px;
+    }
 
-  .hero__title {
-    font-size: 46px;
-  }
+    .hero__aside {
+      flex: 0 0 310px;
+      min-height: 440px;
+      padding: 40px 25px;
+    }
 
-  .hero__aside {
-    flex: 0 0 310px;
-    min-height: 440px;
-    padding: 40px 25px;
-  }
+    .hero__list-item {
+      font-size: 26px;
+    }
 
-  .hero__list-item {
-    font-size: 26px;
-  }
+    .hero__card {
+      min-height: 215px;
+      padding: 25px;
+    }
 
-  .hero__card {
-    min-height: 215px;
-    padding: 25px;
-  }
+    .dept {
+      min-height: 630px;
+    }
 
-  .dept {
-    min-height: 630px;
-  }
+    .dept__media {
+      flex: 0 0 270px;
+    }
 
-  .dept__media {
-    flex: 0 0 270px;
-  }
+    .dept__content {
+      padding: 25px 30px 30px 25px;
+    }
 
-  .dept__content {
-    padding: 25px 30px 30px 25px;
-  }
+    .team__banner {
+      padding: 90px 0 90px 70px;
+    }
 
-  .team__banner {
-    padding: 90px 0 90px 70px;
-  }
+    .why__media {
+      min-height: 620px;
+    }
 
-  .why__media {
-    min-height: 620px;
-  }
+    .cta__card {
+      padding: 60px;
+    }
 
-  .cta__card {
-    padding: 60px;
-  }
-
-  .foot__top {
-    padding-top: 70px;
-  }
+    .foot__top {
+      padding-top: 70px;
+    }
 
 }//1365
 
@@ -361,6 +360,25 @@
   .dept__btn {
     margin-top: 20px;
   }
+
+  .hero--dark {
+    .hero__main,
+    .hero__aside--img {
+      width: 100%;
+      max-width: 100%;
+    }
+  }
+  .hero__aside--img {
+
+    flex-direction: column;
+    img {
+      position: static;
+    }
+    .hero__aside {
+      -webkit-border-radius: 0 0 20px 20px;
+              border-radius: 0 0 20px 20px;
+    }
+  }
 }//991
 
 
@@ -535,6 +553,10 @@
     margin-top: 25px;
     padding: 15px 0;
   }
+  .hero__aside--img .hero__aside {
+    width: 100%;
+    max-width: 100%;
+  }
 
 }//767
 
@@ -587,7 +609,7 @@
   }
 
   .head__logo {
-    
+
     align-self: center;
     justify-self: auto;
     width: 108px;
@@ -645,8 +667,7 @@
 
   /* --- Hero --- */
 
-  .hero {
-    margin-top: 10px;
+  .hero:not(.hero--dark) {    
     padding: 0;
     background: none;
   }

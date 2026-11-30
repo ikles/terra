@@ -288,10 +288,16 @@ img {
       padding-right: 15px; } }
 
 .cpadding {
-  padding: 0 calc((100% - 1600px)/2); }
+  padding: 0 calc((100% - 1400px)/2); }
+  @media only screen and (max-width: 1440px) {
+    .cpadding {
+      padding: 0 calc((100% - 1220px)/2); } }
+  @media only screen and (max-width: 1280px) {
+    .cpadding {
+      padding: 0 calc((100% - 1170px)/2); } }
   @media only screen and (max-width: 1199px) {
     .cpadding {
-      padding-right: calc((100% - 970px)/2); } }
+      padding: 0 calc((100% - 970px)/2); } }
   @media only screen and (max-width: 991px) {
     .cpadding {
       padding: 0 calc((100% - 750px)/2); } }
@@ -346,6 +352,11 @@ img {
     display: block !important; }
   .hidden-mnu {
     display: none; } }
+
+:root {
+  --c1: #0e5e81;
+  --c2: #e7eff3;
+  --txt: #2d2a2a; }
 
 a {
   text-decoration: none; }
@@ -585,6 +596,7 @@ body {
   max-width: 1400px;
   margin: 0 auto;
   padding-top: 14px;
+  padding-bottom: 20px;
   border-top: 1px solid #b7ceda; }
 
 .head__services-list {
@@ -620,9 +632,11 @@ body {
 
 /* Hero */
 .hero {
-  margin-top: 20px;
   padding: 80px 0 120px;
   background: url("../img/hero-bg.jpg") center center/cover no-repeat; }
+  .hero--dark {
+    background-image: none;
+    background: var(--txt); }
 
 .hero__top {
   display: flex;
@@ -747,6 +761,36 @@ body {
   font-size: 16px;
   font-weight: 500;
   line-height: 1.4; }
+
+.hero--dark .hero__top {
+  max-width: 100%;
+  margin-top: 22px; }
+
+.hero--dark .hero__main {
+  background: none;
+  padding: 0;
+  flex: 1 1 50%;
+  max-width: 50%; }
+
+.hero--dark .hero__card {
+  background: var(--c1); }
+
+.hero__aside--img {
+  display: flex;
+  flex: 1 1 50%;
+  max-width: 50%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 30px; }
+  .hero__aside--img img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    width: 100%;
+    height: 100%; }
+  .hero__aside--img .hero__aside {
+    position: relative; }
 
 /* Departments */
 .section {
@@ -1185,7 +1229,8 @@ textarea {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
-  margin-top: 30px; }
+  margin-top: 30px;
+  counter-reset: dir; }
 
 .dir {
   position: relative;
@@ -1195,7 +1240,8 @@ textarea {
   padding: 40px 30px 30px;
   border-radius: 30px;
   background: #e7eff3;
-  color: #2d2a2a; }
+  color: #2d2a2a;
+  counter-increment: dir; }
 
 .dir__icon {
   align-self: flex-start;
@@ -1210,6 +1256,8 @@ textarea {
   font-size: 96px;
   font-weight: 400;
   line-height: 1; }
+  .dir__num:before {
+    content: counter(dir, decimal-leading-zero); }
 
 .dir__name {
   max-width: 320px;
@@ -1236,15 +1284,17 @@ textarea {
   font-size: 18px;
   font-weight: 600;
   line-height: 1; }
+  .dir__link:after {
+    content: "";
+    display: inline-block;
+    flex: none;
+    width: 21px;
+    height: 16px;
+    background: url("../img/arrow-blue.svg") no-repeat center; }
 
 .dir__link:hover {
   color: #0b4d6a;
   text-decoration: none; }
-
-.dir__arrow {
-  flex: none;
-  width: 18px;
-  height: auto; }
 
 /* Typical situations */
 .situations__grid {
@@ -1318,7 +1368,8 @@ textarea {
 
 .situations__list {
   margin-top: 30px;
-  color: #ffffff; }
+  color: #ffffff;
+  margin-bottom: 30px; }
 
 .situations__result {
   margin-top: auto;
@@ -1427,7 +1478,6 @@ textarea {
 
 .phero--contacts {
   height: 626px;
-  margin-top: 120px;
   background-image: url("../img/contacts-hero-bg.jpg"); }
 
 .phero--projects {
@@ -1437,7 +1487,6 @@ textarea {
 
 .phero--about {
   height: 626px;
-  margin-top: 291px;
   background-image: url("../img/about-hero-bg.jpg"); }
 
 .phero__contain {
@@ -1445,9 +1494,10 @@ textarea {
   height: 100%;
   padding-top: 40px; }
 
-.breadcrumbs {
+.breadcrumbs ul {
   display: flex;
-  align-items: center; }
+  align-items: center;
+  overflow-x: auto; }
 
 .breadcrumbs li {
   display: flex;
@@ -1455,7 +1505,11 @@ textarea {
   color: #ffffff;
   font-size: 16px;
   font-weight: 500;
-  line-height: 1; }
+  line-height: 1;
+  white-space: nowrap; }
+
+.breadcrumbs .cpadding {
+  padding-right: 0; }
 
 .breadcrumbs li + li::before {
   content: "";
@@ -2714,7 +2768,18 @@ textarea {
     margin-top: 30px;
     padding: 20px 0; }
   .dept__btn {
-    margin-top: 20px; } }
+    margin-top: 20px; }
+  .hero--dark .hero__main,
+  .hero--dark .hero__aside--img {
+    width: 100%;
+    max-width: 100%; }
+  .hero__aside--img {
+    flex-direction: column; }
+    .hero__aside--img img {
+      position: static; }
+    .hero__aside--img .hero__aside {
+      -webkit-border-radius: 0 0 20px 20px;
+      border-radius: 0 0 20px 20px; } }
 
 /* ---------- 767 ---------- */
 @media only screen and (max-width: 767px) {
@@ -2808,7 +2873,10 @@ textarea {
     width: 200px; }
   .foot__bottom {
     margin-top: 25px;
-    padding: 15px 0; } }
+    padding: 15px 0; }
+  .hero__aside--img .hero__aside {
+    width: 100%;
+    max-width: 100%; } }
 
 /* ---------- 575 (мобильный макет из Figma) ---------- */
 @media only screen and (max-width: 575px) {
@@ -2879,8 +2947,7 @@ textarea {
   .burger::after {
     bottom: -6px; }
   /* --- Hero --- */
-  .hero {
-    margin-top: 10px;
+  .hero:not(.hero--dark) {
     padding: 0;
     background: none; }
   .hero__media {
@@ -3204,8 +3271,6 @@ textarea {
    ========================================================= */
 /* ---------- 1365 ---------- */
 @media only screen and (max-width: 1365px) {
-  .phero--about {
-    margin-top: 240px; }
   .phero__info {
     max-width: 500px; }
   .phero__title {
@@ -3218,10 +3283,6 @@ textarea {
 
 /* ---------- 1199 ---------- */
 @media only screen and (max-width: 1199px) {
-  .phero--contacts,
-  .phero--projects,
-  .phero--about {
-    margin-top: 90px; }
   .phero--contacts,
   .phero--about {
     height: 540px; }
@@ -3308,7 +3369,6 @@ textarea {
   .phero--projects,
   .phero--about {
     height: auto;
-    margin-top: 70px;
     padding-bottom: 50px; }
   .phero__contain {
     height: auto; }
@@ -3622,7 +3682,6 @@ textarea {
   /* --- Страница «О компании» --- */
   .phero--about {
     height: auto;
-    margin-top: 80px;
     padding-bottom: 80px;
     background-image: url("../img/mob-about-hero.jpg"); }
   .phero__card--plain {

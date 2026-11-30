@@ -46,9 +46,15 @@
 }
 
 .cpadding {  
-  padding: 0 calc((100% - 1600px)/2);
+  padding: 0 calc((100% - 1400px)/2);
+  @media only screen and (max-width : 1440px) {
+    padding: 0 calc((100% - 1220px)/2);
+  }
+  @media only screen and (max-width : 1280px) {    
+    padding: 0 calc((100% - 1170px)/2);
+  }
   @media only screen and (max-width : 1199px) {    
-    padding-right: calc((100% - 970px)/2);
+    padding: 0 calc((100% - 970px)/2);
   }
   @media only screen and (max-width : 991px) {    
     padding: 0 calc((100% - 750px)/2);

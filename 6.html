@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>6. Контакты</title>
+  @@include('var/_styless.html')
+</head>
+<body>
+  @@include('var/_header.html')
+  <section class="phero phero--contacts">
+    <div class="contain phero__contain">
+     <div class="breadcrumbs">
+      <ul>
+        <li><a href="">Главная</a></li>
+        <li>Контакты</li>
+      </ul>
+    </div>
+
+    <div class="phero__info">
+      <div class="h2 phero__title">Контакты</div>
+      <div class="subtitle _wh phero__subtitle">Контакты компании ТЕРРА в Твери.</div>
+    </div>
+
+    <div class="phero__card phero__card--contacts">
+      <div class="phero__badge">TERRA</div>
+      <ul class="phero__list">
+        <li>геодезия</li>
+        <li>кадастр</li>
+        <li>право</li>
+      </ul>
+      <div class="phero__note">Официальный договор, понятные сроки и сопровождение до результата.</div>
+    </div>
+  </div>
+</section>
+
+<section class="contacts-cards section">
+  <div class="contain">
+    <div class="contacts-cards__grid">
+      <div class="contacts-cards__card">
+        <img class="contacts-cards__icon" src="img/contact-phone.svg" alt="">
+        <div class="contacts-cards__title">Телефон</div>
+        <div class="contacts-cards__value"><a href="tel:+74822476565">+7 (4822) 47-65-65</a></div>
+      </div>
+
+      <div class="contacts-cards__card">
+        <img class="contacts-cards__icon" src="img/contact-mail.svg" alt="">
+        <div class="contacts-cards__title">Почта</div>
+        <div class="contacts-cards__value"><a href="mailto:info@terratver.ru">info@terratver.ru</a></div>
+      </div>
+
+      <div class="contacts-cards__card">
+        <img class="contacts-cards__icon" src="img/contact-pin.svg" alt="">
+        <div class="contacts-cards__title">Адрес</div>
+        <div class="contacts-cards__value contacts-cards__value--address">г. Тверь, ул. Паши Савельевой, 33А</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+@@include('var/_cta.html')
+@@include('var/_footer.html')
+@@include('var/_scripts.html')
+</body>
+</html>

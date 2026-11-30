@@ -2,9 +2,8 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ТЕРРА — геодезия, кадастр, изыскания и юридическое сопровождение в Твери и Тверской области.">
-  <title>ТЕРРА — геодезия, кадастр, изыскания и юридическое сопровождение</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>1. Главная</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -18,7 +17,7 @@
   <header class="head">
   <div class="head__top">
     <nav class="head__nav">
-      <a class="active" href="#">Главная</a>
+      <a class="active" href="">Главная</a>
       <a href="#">О компании</a>
       <a href="#">Услуги</a>
       <a href="#">Проекты</a>
@@ -62,7 +61,7 @@
         </ul>
       </div>
 
-      <a class="head__logo" href="#">
+      <a class="head__logo" href="./index.html">
         <img src="img/logo.svg" alt="">
       </a>
 
@@ -99,7 +98,7 @@
     </div>
   </div>  
 </header>
-  <section class="hero" id="hero">
+  <section class="hero">
     <div class="contain">
       <div class="hero__media">
         <img src="img/mob-hero.jpg" alt="">
@@ -129,48 +128,74 @@
       </div>
 
       <div class="hero__cards">
-        <div class="hero__card">
-          <img src="img/icon-exp.svg" alt="">
-          <div class="hero__card-title">Работаем с 2017 года</div>
-          <div class="hero__card-text">Более 1000 выполненных проектов</div>
-        </div>
-        <div class="hero__card">
-          <img src="img/icon-sro.svg" alt="">
-          <div class="hero__card-title">Члены СРО</div>
-          <div class="hero__card-text">№ И-038-006950203634-1036</div>
-        </div>
-        <div class="hero__card">
-          <img src="img/icon-team.svg" alt="">
-          <div class="hero__card-title">Командная экспертиза</div>
-          <div class="hero__card-text">Геодезисты, кадастровые инженеры, юристы</div>
-        </div>
-        <div class="hero__card">
-          <img src="img/icon-resp.svg" alt="">
-          <div class="hero__card-title">Ответственность<br>за результат</div>
-          <div class="hero__card-text">Сопровождаем проект до результата</div>
-        </div>
-      </div>
+  <div class="hero__card">
+    <img src="img/icon-exp.svg" alt="">
+    <div class="hero__card-title">Работаем с 2017 года</div>
+    <div class="hero__card-text">Более 1000 выполненных проектов</div>
+  </div>
+  <div class="hero__card">
+    <img src="img/icon-sro.svg" alt="">
+    <div class="hero__card-title">Члены СРО</div>
+    <div class="hero__card-text">№ И-038-006950203634-1036</div>
+  </div>
+  <div class="hero__card">
+    <img src="img/icon-team.svg" alt="">
+    <div class="hero__card-title">Командная экспертиза</div>
+    <div class="hero__card-text">Геодезисты, кадастровые инженеры, юристы</div>
+  </div>
+  <div class="hero__card">
+    <img src="img/icon-resp.svg" alt="">
+    <div class="hero__card-title">Ответственность<br>за результат</div>
+    <div class="hero__card-text">Сопровождаем проект до результата</div>
+  </div>
+</div>
     </div>
   </section>
 
-  <section class="section depts" id="departments">
-    <div class="contain">
-      <div class="depts__title h2">Наши отделы</div>
-      <div class="subtitle">Четыре направления, которые закрывают задачи по земле, объектам недвижимости и строительству.</div>
+  <section class="section depts">
+  <div class="contain">
+    <div class="depts__title h2">Наши отделы</div>
+    <div class="subtitle">Четыре направления, которые закрывают задачи по земле, объектам недвижимости и строительству.</div>
 
-      <div class="depts__grid">
+    <div class="depts__grid">
+      <div class="dept">
+        <div class="dept__content">
+          <div class="dept__title">Геодезический отдел</div>
+          <div class="dept__desc txt">Геодезическое сопровождение строительства: разбивка, исполнительные съёмки, контроль, ГРО и подсчёт объёмов.</div>
+          <ul class="ul__list">
+            <li>Исполнительные съёмки</li>
+            <li>Разбивочные работы</li>
+            <li>Геодезическая разбивочная основа</li>
+            <li>Геодезический контроль</li>
+            <li>Подсчёт объёмов земляных работ</li>
+          </ul>
+          <a class="dept__btn btn " href="#">
+            <span class="dept__btn-txt">Подробнее</span>
+            <svg class="dept__btn-icon" width="18" height="8" viewBox="0 0 18 8" fill="none" aria-hidden="true">
+              <path d="M0 4h17M13 1l4 3-4 3" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </a>
+        </div>
+        <div class="dept__media">
+          <picture class="dept__pic">
+            <source media="(max-width: 375px)" srcset="img/mob-dept-geo.jpg">
+              <img src="img/dept-geo.jpg" alt="" width="305" height="640">
+            </picture>
+          </div>
+        </div>
+
         <div class="dept">
           <div class="dept__content">
-            <div class="dept__title">Геодезический отдел</div>
-            <div class="dept__desc txt">Геодезическое сопровождение строительства: разбивка, исполнительные съёмки, контроль, ГРО и подсчёт объёмов.</div>
+            <div class="dept__title">Кадастровый отдел</div>
+            <div class="dept__desc txt">Кадастровые и градостроительные работы по земельным участкам, зданиям, помещениям и объектам недвижимости.</div>
             <ul class="ul__list">
-              <li>Исполнительные съёмки</li>
-              <li>Разбивочные работы</li>
-              <li>Геодезическая разбивочная основа</li>
-              <li>Геодезический контроль</li>
-              <li>Подсчёт объёмов земляных работ</li>
+              <li>Земельные участки</li>
+              <li>Кадастровый учёт и регистрация</li>
+              <li>Технические планы</li>
+              <li>Градостроительные документы</li>
+              <li>Кадастровый и градостроительный аудит</li>
             </ul>
-            <a class="dept__btn btn " href="#">
+            <a class="dept__btn btn" href="#">
               <span class="dept__btn-txt">Подробнее</span>
               <svg class="dept__btn-icon" width="18" height="8" viewBox="0 0 18 8" fill="none" aria-hidden="true">
                 <path d="M0 4h17M13 1l4 3-4 3" stroke="currentColor" stroke-width="2"/>
@@ -179,24 +204,24 @@
           </div>
           <div class="dept__media">
             <picture class="dept__pic">
-              <source media="(max-width: 375px)" srcset="img/mob-dept-geo.jpg">
-                <img src="img/dept-geo.jpg" alt="" width="305" height="640">
+              <source media="(max-width: 375px)" srcset="img/mob-dept-cad.jpg">
+                <img src="img/dept-cad.jpg" alt="" width="305" height="640">
               </picture>
             </div>
           </div>
 
           <div class="dept">
             <div class="dept__content">
-              <div class="dept__title">Кадастровый отдел</div>
-              <div class="dept__desc txt">Кадастровые и градостроительные работы по земельным участкам, зданиям, помещениям и объектам недвижимости.</div>
+              <div class="dept__title">Отдел изысканий</div>
+              <div class="dept__desc txt">Топографические съёмки и инженерно-геодезические изыскания для проектирования, строительства, подключения коммуникаций и ввода объектов.</div>
               <ul class="ul__list">
-                <li>Земельные участки</li>
-                <li>Кадастровый учёт и регистрация</li>
-                <li>Технические планы</li>
-                <li>Градостроительные документы</li>
-                <li>Кадастровый и градостроительный аудит</li>
+                <li>Топографическая съёмка</li>
+                <li>Инженерно-геодезические изыскания</li>
+                <li>Топосъёмка с ортофотопланом</li>
+                <li>Съёмка для ввода объекта в эксплуатацию</li>
+                <li>Вынос границ и съёмка коммуникаций</li>
               </ul>
-              <a class="dept__btn btn" href="#">
+              <a class="dept__btn btn " href="#">
                 <span class="dept__btn-txt">Подробнее</span>
                 <svg class="dept__btn-icon" width="18" height="8" viewBox="0 0 18 8" fill="none" aria-hidden="true">
                   <path d="M0 4h17M13 1l4 3-4 3" stroke="currentColor" stroke-width="2"/>
@@ -205,22 +230,22 @@
             </div>
             <div class="dept__media">
               <picture class="dept__pic">
-                <source media="(max-width: 375px)" srcset="img/mob-dept-cad.jpg">
-                  <img src="img/dept-cad.jpg" alt="" width="305" height="640">
+                <source media="(max-width: 375px)" srcset="img/mob-dept-survey.jpg">
+                  <img src="img/dept-survey.jpg" alt="" width="305" height="640">
                 </picture>
               </div>
             </div>
 
             <div class="dept">
               <div class="dept__content">
-                <div class="dept__title">Отдел изысканий</div>
-                <div class="dept__desc txt">Топографические съёмки и инженерно-геодезические изыскания для проектирования, строительства, подключения коммуникаций и ввода объектов.</div>
+                <div class="dept__title">Юридический отдел</div>
+                <div class="dept__desc txt">Юридическое сопровождение недвижимости, земельных вопросов, сделок, споров и взаимодействия с государственными органами.</div>
                 <ul class="ul__list">
-                  <li>Топографическая съёмка</li>
-                  <li>Инженерно-геодезические изыскания</li>
-                  <li>Топосъёмка с ортофотопланом</li>
-                  <li>Съёмка для ввода объекта в эксплуатацию</li>
-                  <li>Вынос границ и съёмка коммуникаций</li>
+                  <li>Консультации и правовая экспертиза</li>
+                  <li>Договоры и сделки с недвижимостью</li>
+                  <li>Претензии и досудебное урегулирование</li>
+                  <li>Судебные споры</li>
+                  <li>Госорганы и исполнительное производство</li>
                 </ul>
                 <a class="dept__btn btn " href="#">
                   <span class="dept__btn-txt">Подробнее</span>
@@ -231,97 +256,71 @@
               </div>
               <div class="dept__media">
                 <picture class="dept__pic">
-                  <source media="(max-width: 375px)" srcset="img/mob-dept-survey.jpg">
-                    <img src="img/dept-survey.jpg" alt="" width="305" height="640">
+                  <source media="(max-width: 375px)" srcset="img/mob-dept-law.jpg">
+                    <img src="img/dept-law.jpg" alt="" width="305" height="640">
                   </picture>
                 </div>
               </div>
-
-              <div class="dept">
-                <div class="dept__content">
-                  <div class="dept__title">Юридический отдел</div>
-                  <div class="dept__desc txt">Юридическое сопровождение недвижимости, земельных вопросов, сделок, споров и взаимодействия с государственными органами.</div>
-                  <ul class="ul__list">
-                    <li>Консультации и правовая экспертиза</li>
-                    <li>Договоры и сделки с недвижимостью</li>
-                    <li>Претензии и досудебное урегулирование</li>
-                    <li>Судебные споры</li>
-                    <li>Госорганы и исполнительное производство</li>
-                  </ul>
-                  <a class="dept__btn btn " href="#">
-                    <span class="dept__btn-txt">Подробнее</span>
-                    <svg class="dept__btn-icon" width="18" height="8" viewBox="0 0 18 8" fill="none" aria-hidden="true">
-                      <path d="M0 4h17M13 1l4 3-4 3" stroke="currentColor" stroke-width="2"/>
-                    </svg>
-                  </a>
-                </div>
-                <div class="dept__media">
-                  <picture class="dept__pic">
-                    <source media="(max-width: 375px)" srcset="img/mob-dept-law.jpg">
-                      <img src="img/dept-law.jpg" alt="" width="305" height="640">
-                    </picture>
-                  </div>
-                </div>
-              </div>
             </div>
-          </section>
+          </div>
+        </section>
 
-          <section class="section team" id="about">
-            <div class="team__wrap">
-              <div class="team__banner">
-                <div class="team__panel">
-                  <div class="team__badge">
-                    <span class="team__badge-dot"></span>
-                    <span class="team__badge-txt">Кто мы</span>
-                  </div>
-                  <div class="team__title h2">Не один специалист, а команда с разными компетенциями</div>
-                  <div class="txt team__text">ТЕРРА объединяет геодезический, кадастровый, изыскательский и юридический отделы. Мы работаем с частными клиентами, застройщиками, проектировщиками, подрядчиками и организациями.</div>
-                  <div class="txt team__text">Наша задача — не просто выполнить отдельный выезд или подготовить документ, а довести задачу до понятного результата.</div>
-                </div>
-              </div>
-            </div>
-          </section>
+  <section class="section team">
+    <div class="team__wrap">
+      <div class="team__banner">
+        <div class="team__panel">
+          <div class="team__badge">
+            <span class="team__badge-dot"></span>
+            <span class="team__badge-txt">Кто мы</span>
+          </div>
+          <div class="team__title h2">Не один специалист, а команда с разными компетенциями</div>
+          <div class="txt team__text">ТЕРРА объединяет геодезический, кадастровый, изыскательский и юридический отделы. Мы работаем с частными клиентами, застройщиками, проектировщиками, подрядчиками и организациями.</div>
+          <div class="txt team__text">Наша задача — не просто выполнить отдельный выезд или подготовить документ, а довести задачу до понятного результата.</div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-          <section class="section why" id="why">
-            <div class="contain">
-              <div class="why__title h2">Почему нам доверяют</div>
-              <div class="why__grid">
-                <ul class="why__list">
-                  <li class="why__item">
-                    <img src="img/icon-contract.svg" alt="">
-                    <div class="why__text">Официальный<br>договор</div>
-                  </li>
-                  <li class="why__item">
-                    <img src="img/icon-equipment.svg" alt="">
-                    <div class="why__text">Поверенное<br>оборудование</div>
-                  </li>
-                  <li class="why__item">
-                    <img src="img/icon-complex.svg" alt="">
-                    <div class="why__text">Комплексный<br>подход</div>
-                  </li>
-                  <li class="why__item">
-                    <img src="img/icon-build.svg" alt="">
-                    <div class="why__text">Работаем со стройкой<br>и документами</div>
-                  </li>
-                  <li class="why__item">
-                    <img src="img/icon-rosreestr.svg" alt="">
-                    <div class="why__text">Понимаем Росреестр<br>и администрации</div>
-                  </li>
-                  <li class="why__item">
-                    <img src="img/icon-support.svg" alt="">
-                    <div class="why__text">Сопровождаем<br>до результата</div>
-                  </li>
-                </ul>
-                <div class="why__media">
-                  <picture class="why__pic">
-                    <source media="(max-width: 375px)" srcset="img/mob-why.jpg">
-                      <img src="img/why-bg.jpg" alt="" width="690" height="688">
-                    </picture>
-                  </div>
-                </div>
-              </div>
-            </section>
-            <section class="section cta" id="contacts">
+  <section class="section why">
+    <div class="contain">
+      <div class="why__title h2">Почему нам доверяют</div>
+      <div class="why__grid">
+        <ul class="why__list">
+          <li class="why__item">
+            <img src="img/icon-contract.svg" alt="">
+            <div class="why__text">Официальный<br>договор</div>
+          </li>
+          <li class="why__item">
+            <img src="img/icon-equipment.svg" alt="">
+            <div class="why__text">Поверенное<br>оборудование</div>
+          </li>
+          <li class="why__item">
+            <img src="img/icon-complex.svg" alt="">
+            <div class="why__text">Комплексный<br>подход</div>
+          </li>
+          <li class="why__item">
+            <img src="img/icon-build.svg" alt="">
+            <div class="why__text">Работаем со стройкой<br>и документами</div>
+          </li>
+          <li class="why__item">
+            <img src="img/icon-rosreestr.svg" alt="">
+            <div class="why__text">Понимаем Росреестр<br>и администрации</div>
+          </li>
+          <li class="why__item">
+            <img src="img/icon-support.svg" alt="">
+            <div class="why__text">Сопровождаем<br>до результата</div>
+          </li>
+        </ul>
+        <div class="why__media">
+          <picture class="why__pic">
+            <source media="(max-width: 375px)" srcset="img/mob-why.jpg">
+              <img src="img/why-bg.jpg" alt="" width="690" height="688">
+            </picture>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section cta" id="contacts">
   <div class="contain">
     <div class="cta__card">
       <div class="cta__info">
@@ -354,11 +353,11 @@
     </div>
   </div>
 </section>
-            <footer class="foot">
+    <footer class="foot">
   <div class="contain foot__contain">
     <div class="foot__top">
       <div class="foot__brand">
-        <a class="foot__logo" href="#">
+        <a class="foot__logo" href="./index.html">
           <img src="img/logo-light.svg" alt="">
         </a>
         <div class="foot__desc">Комплексные решения в сфере геодезии, кадастра, изысканий и права в Твери и Тверской области.</div>
@@ -421,10 +420,10 @@
     </div>
   </div>
 </footer>
-            <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>  
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>  
 <script src="js/slick.min.js"></script>
 <script src="js/select2.min.js"></script>
 <script src="js/jquery.fancybox.min.js"></script>
 <script src="js/common.js"></script>
-          </body>
-          </html>
+  </body>
+  </html>
