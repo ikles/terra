@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="css/main.css">  
 </head>
 <body>
-  <header class="head">
-  <div class="head__top">
+  <div class="wrapper">
+<header class="head">
+  <div class="head__top" data-da=",.header__col,767,0">
     <nav class="head__nav">
       <a class="active" href="">Главная</a>
       <a href="#">О компании</a>
@@ -27,7 +28,7 @@
   </div>
   <div class="head__main">
     <div class="contain head__contain">
-      <div class="head__contacts">
+      <div class="head__contacts" data-da=",.header__col,767,2">
         <div class="head__phones">
           <a class="head__phone" href="tel:+74822476565">
             <svg class="head__phone-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -65,17 +66,22 @@
         <img src="img/logo.svg" alt="">
       </a>
 
-      <div class="head__cta">
+      <div class="head__cta" data-da=",.header__col,767,5">
         <div class="head__cta-note">Прием по записи</div>
-        <a class="head__cta-btn btn btn--blue" href="#">Оставить заявку</a>
+        <a class="head__cta-btn btn btn--blue btn-js-1" href="#">Оставить заявку</a>
       </div>
+      <a href="tel:+7482273-43-60" class="phone__mob">+7482273-43-60</a>
       <div class="burger__w">
         <span class="burger"></span>  
       </div>
+
+    </div><!--contain-->
+    <div class="header__col mobile__mnu cpadding">
+      
     </div>
   </div>
 
-  <div class="head__services">
+  <div class="head__services" data-da=",.header__col,767,1">
     <div class="head__services-inner">
       <nav class="head__services-list">
         <li class="active">
@@ -98,6 +104,7 @@
     </div>
   </div>  
 </header>
+<main class="main">
   <section class="phero phero--contacts">
     <div class="contain phero__contain">
      <div class="breadcrumbs">
@@ -363,8 +370,8 @@
       </div>
       <form class="cta__form form">
         <div class="form__row">
-          <input type="text" name="name" placeholder="Ваше имя" required>
-          <input type="tel" name="phone" placeholder="Телефон" required>
+          <input type="text" placeholder="Ваше имя" required>
+          <input class="tel" type="tel" placeholder="Телефон" required>
         </div>
         <textarea name="message" placeholder="Кратко опишите задачу" ></textarea>
         <button class="form__submit btn" type="submit">Отправить заявку</button>
@@ -376,6 +383,7 @@
     </div>
   </div>
 </section>
+</main>
 <footer class="foot">
   <div class="contain foot__contain">
     <div class="foot__top">
@@ -443,10 +451,55 @@
     </div>
   </div>
 </footer>
+</div>
+<div class="cookies">
+  <div class="cookies_inn">
+    <div class="contain">
+      <div class="cookies__content">
+        <button class="accept__close">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2.13388 0.366113C1.64573 -0.122038 0.854272 -0.122038 0.366117 0.366113C-0.122039 0.854264 -0.122039 1.64571 0.366117 2.13386L8.23233 10L0.366117 17.8661C-0.122038 18.3543 -0.122039 19.1457 0.366117 19.6339C0.854272 20.122 1.64573 20.122 2.13388 19.6339L10.0001 11.7677L17.8661 19.6337C18.3543 20.1218 19.1457 20.1218 19.6339 19.6337C20.122 19.1455 20.122 18.3541 19.6339 17.8659L11.7679 10L19.6339 2.13405C20.122 1.6459 20.122 0.854453 19.6339 0.366302C19.1457 -0.121849 18.3543 -0.121849 17.8661 0.366302L10.0001 8.23225L2.13388 0.366113Z" fill="white" />
+          </svg>    
+        </button>
+        <div class="cookies__text">
+          Этот сайт использует файлы cookies и сервисы сбора технических данных  посетителей (данные об IP-адресе, местоположении и др.) для обеспечения  работоспособности и улучшения качества обслуживания. Продолжая  использовать наш сайт, вы автоматически соглашаетесь с использованием  данных технологий.
+        </div>
+      </div>
+      <button class="btn cookies__btn">
+        Принимаю
+      </button>
+    </div>
+  </div>
+</div>
+
+  <div class="modal-overlay modal-overlay_1">        
+    <div class="modal-form__layout"></div>
+    <div class="modal-form__block">     
+        <span class="modal-close modal-close_1"></span>
+      <div class="modal-form__inner">
+      <div class="modal-form__title">
+        Отправить заявку
+      </div>
+      <form>                
+        <input type="text" placeholder="Ваше имя" required>
+        <input class="tel" type="tel" placeholder="Телефон" required>
+        <label class="form__check">
+          <input class="form__check-input" type="checkbox" name="agree" checked required>
+          <span class="form__check-text">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a>.</span>
+        </label> 
+        <button class="form__submit btn" type="submit">Отправить заявку</button>
+      </form>
+        
+      </div>
+    </div>
+  </div><!--modal-overlay-->
+
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>  
+<script src="js/jquery.maskedinput.min.js"></script>
 <script src="js/slick.min.js"></script>
 <script src="js/select2.min.js"></script>
 <script src="js/jquery.fancybox.min.js"></script>
 <script src="js/common.js"></script>
+<script src="js/dynamic_adapt.js"></script>
 </body>
 </html>

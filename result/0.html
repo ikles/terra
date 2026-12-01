@@ -646,10 +646,54 @@
     </div>
   </section>
 
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>  
+  <div class="cookies">
+  <div class="cookies_inn">
+    <div class="contain">
+      <div class="cookies__content">
+        <button class="accept__close">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2.13388 0.366113C1.64573 -0.122038 0.854272 -0.122038 0.366117 0.366113C-0.122039 0.854264 -0.122039 1.64571 0.366117 2.13386L8.23233 10L0.366117 17.8661C-0.122038 18.3543 -0.122039 19.1457 0.366117 19.6339C0.854272 20.122 1.64573 20.122 2.13388 19.6339L10.0001 11.7677L17.8661 19.6337C18.3543 20.1218 19.1457 20.1218 19.6339 19.6337C20.122 19.1455 20.122 18.3541 19.6339 17.8659L11.7679 10L19.6339 2.13405C20.122 1.6459 20.122 0.854453 19.6339 0.366302C19.1457 -0.121849 18.3543 -0.121849 17.8661 0.366302L10.0001 8.23225L2.13388 0.366113Z" fill="white" />
+          </svg>    
+        </button>
+        <div class="cookies__text">
+          Этот сайт использует файлы cookies и сервисы сбора технических данных  посетителей (данные об IP-адресе, местоположении и др.) для обеспечения  работоспособности и улучшения качества обслуживания. Продолжая  использовать наш сайт, вы автоматически соглашаетесь с использованием  данных технологий.
+        </div>
+      </div>
+      <button class="btn cookies__btn">
+        Принимаю
+      </button>
+    </div>
+  </div>
+</div>
+
+  <div class="modal-overlay modal-overlay_1">        
+    <div class="modal-form__layout"></div>
+    <div class="modal-form__block">     
+        <span class="modal-close modal-close_1"></span>
+      <div class="modal-form__inner">
+      <div class="modal-form__title">
+        Отправить заявку
+      </div>
+      <form>                
+        <input type="text" placeholder="Ваше имя" required>
+        <input class="tel" type="tel" placeholder="Телефон" required>
+        <label class="form__check">
+          <input class="form__check-input" type="checkbox" name="agree" checked required>
+          <span class="form__check-text">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a>.</span>
+        </label> 
+        <button class="form__submit btn" type="submit">Отправить заявку</button>
+      </form>
+        
+      </div>
+    </div>
+  </div><!--modal-overlay-->
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>  
+<script src="js/jquery.maskedinput.min.js"></script>
 <script src="js/slick.min.js"></script>
 <script src="js/select2.min.js"></script>
 <script src="js/jquery.fancybox.min.js"></script>
 <script src="js/common.js"></script>
+<script src="js/dynamic_adapt.js"></script>
 </body>
 </html>

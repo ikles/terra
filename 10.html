@@ -47,21 +47,377 @@
     <div class="contain">
       <div class="h2 projects__title">Наши проекты</div>
       <div class="subtitle projects__subtitle">Пока это демонстрационный блок. Сюда можно добавить реальные объекты, фото и краткие результаты.</div>
+      <div class="projects__body">
+        <div class="projects__filters">
+          <button class="projects__filter active" type="button" data-filter="all">Все проекты</button>
+          <button class="projects__filter" type="button" data-filter="geodesy">Геодезия</button>
+          <button class="projects__filter" type="button" data-filter="survey">Изыскания</button>
+          <button class="projects__filter" type="button" data-filter="legal">Юридическое сопровождение</button>
+          <button class="projects__filter" type="button" data-filter="complex">Комплексные проекты</button>
+        </div>
+        <div class="projects__list">
+          <div class="projects__list">
 
-      <div class="projects__filters">
-        <a class="projects__filter active" href="">Все проекты</a>
-        <a class="projects__filter" href="">Геодезия</a>
-        <a class="projects__filter" href="">Изыскания</a>
-        <a class="projects__filter" href="">Юридическое сопровождение</a>
-        <a class="projects__filter" href="">Комплексные проекты</a>
+            <div class="project" data-category="geodesy">
+              <div class="project__left">
+                <div class="project__media">
+                  <img src="img/project-photo.jpg" alt="">
+                </div>
+
+                <div class="project__meta">
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-location.svg" alt="">Локация</div>
+                    <div class="project__meta-value">Г. Москва Ул. Пушкина дом Колотушкина 10</div>
+                  </div>
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-calendar.svg" alt="">Период работ</div>
+                    <div class="project__meta-value">10.25 -05.26</div>
+                  </div>
+                </div>
+
+                <div class="project__divider"></div>
+
+                <div class="project__materials">
+                  <div class="project__materials-title">Материалы проекта</div>
+                  <div class="project__chips">
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Исполнительные схемы</div>
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Результаты измерений</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project__info">
+                <div class="project__badge">Геодезия</div>
+                <div class="h2 project__title">Жилой комплекс</div>
+                <div class="project__subtitle">Геодезическое сопровождение строительства</div>
+                <div class="project__desc">Многоквартирный жилой комплекс с благоустройством прилегающей территории.</div>
+                <div class="project__desc"><b>Задача.</b> Обеспечить единую геодезическую основу и контроль геометрии на этапах строительства.</div>
+
+                <div class="project__works-title">Выполненные работы</div>
+                <ul class="checklist checklist--blue project__works">
+                  <li>Создание и проверка разбивочной основы.</li>
+                  <li>Вынос осей и проектных отметок.</li>
+                  <li>Контроль положения конструкции и исполнительные съёмки.</li>
+                </ul>
+
+                <div class="project__result">
+                  <div class="project__result-title">Результат</div>
+                  <div class="project__result-text">Комплект исполнительных схем и результаты контрольных измерений по выполненным этапам.</div>
+                </div>
+
+                <a class="btn btn--blue project__btn" href="">Обсудить похожий объект <i></i></a>
+              </div>
+            </div>
+
+            <div class="project" data-category="survey">
+              <div class="project__left">
+                <div class="project__media">
+                  <img src="img/project-photo.jpg" alt="">
+                </div>
+
+                <div class="project__meta">
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-location.svg" alt="">Локация</div>
+                    <div class="project__meta-value">Г. Москва Ул. Пушкина дом Колотушкина 10</div>
+                  </div>
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-calendar.svg" alt="">Период работ</div>
+                    <div class="project__meta-value">10.25 -05.26</div>
+                  </div>
+                </div>
+
+                <div class="project__divider"></div>
+
+                <div class="project__materials">
+                  <div class="project__materials-title">Материалы проекта</div>
+                  <div class="project__chips">
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Исполнительные схемы</div>
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Результаты измерений</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project__info">
+                <div class="project__badge">Геодезия</div>
+                <div class="h2 project__title">Жилой комплекс</div>
+                <div class="project__subtitle">Геодезическое сопровождение строительства</div>
+                <div class="project__desc">Многоквартирный жилой комплекс с благоустройством прилегающей территории.</div>
+                <div class="project__desc"><b>Задача.</b> Обеспечить единую геодезическую основу и контроль геометрии на этапах строительства.</div>
+
+                <div class="project__works-title">Выполненные работы</div>
+                <ul class="checklist checklist--blue project__works">
+                  <li>Создание и проверка разбивочной основы.</li>
+                  <li>Вынос осей и проектных отметок.</li>
+                  <li>Контроль положения конструкции и исполнительные съёмки.</li>
+                </ul>
+
+                <div class="project__result">
+                  <div class="project__result-title">Результат</div>
+                  <div class="project__result-text">Комплект исполнительных схем и результаты контрольных измерений по выполненным этапам.</div>
+                </div>
+
+                <a class="btn btn--blue project__btn" href="">Обсудить похожий объект <i></i></a>
+              </div>
+            </div>
+
+            <div class="project" data-category="complex">
+              <div class="project__left">
+                <div class="project__media">
+                  <img src="img/project-photo.jpg" alt="">
+                </div>
+
+                <div class="project__meta">
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-location.svg" alt="">Локация</div>
+                    <div class="project__meta-value">Г. Москва Ул. Пушкина дом Колотушкина 10</div>
+                  </div>
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-calendar.svg" alt="">Период работ</div>
+                    <div class="project__meta-value">10.25 -05.26</div>
+                  </div>
+                </div>
+
+                <div class="project__divider"></div>
+
+                <div class="project__materials">
+                  <div class="project__materials-title">Материалы проекта</div>
+                  <div class="project__chips">
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Исполнительные схемы</div>
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Результаты измерений</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project__info">
+                <div class="project__badge">Геодезия</div>
+                <div class="h2 project__title">Жилой комплекс</div>
+                <div class="project__subtitle">Геодезическое сопровождение строительства</div>
+                <div class="project__desc">Многоквартирный жилой комплекс с благоустройством прилегающей территории.</div>
+                <div class="project__desc"><b>Задача.</b> Обеспечить единую геодезическую основу и контроль геометрии на этапах строительства.</div>
+
+                <div class="project__works-title">Выполненные работы</div>
+                <ul class="checklist checklist--blue project__works">
+                  <li>Создание и проверка разбивочной основы.</li>
+                  <li>Вынос осей и проектных отметок.</li>
+                  <li>Контроль положения конструкции и исполнительные съёмки.</li>
+                </ul>
+
+                <div class="project__result">
+                  <div class="project__result-title">Результат</div>
+                  <div class="project__result-text">Комплект исполнительных схем и результаты контрольных измерений по выполненным этапам.</div>
+                </div>
+
+                <a class="btn btn--blue project__btn" href="">Обсудить похожий объект <i></i></a>
+              </div>
+            </div>
+
+            <div class="project" data-category="legal">
+              <div class="project__left">
+                <div class="project__media">
+                  <img src="img/project-photo.jpg" alt="">
+                </div>
+
+                <div class="project__meta">
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-location.svg" alt="">Локация</div>
+                    <div class="project__meta-value">Г. Москва Ул. Пушкина дом Колотушкина 10</div>
+                  </div>
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-calendar.svg" alt="">Период работ</div>
+                    <div class="project__meta-value">10.25 -05.26</div>
+                  </div>
+                </div>
+
+                <div class="project__divider"></div>
+
+                <div class="project__materials">
+                  <div class="project__materials-title">Материалы проекта</div>
+                  <div class="project__chips">
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Исполнительные схемы</div>
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Результаты измерений</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project__info">
+                <div class="project__badge">Геодезия</div>
+                <div class="h2 project__title">Жилой комплекс</div>
+                <div class="project__subtitle">Геодезическое сопровождение строительства</div>
+                <div class="project__desc">Многоквартирный жилой комплекс с благоустройством прилегающей территории.</div>
+                <div class="project__desc"><b>Задача.</b> Обеспечить единую геодезическую основу и контроль геометрии на этапах строительства.</div>
+
+                <div class="project__works-title">Выполненные работы</div>
+                <ul class="checklist checklist--blue project__works">
+                  <li>Создание и проверка разбивочной основы.</li>
+                  <li>Вынос осей и проектных отметок.</li>
+                  <li>Контроль положения конструкции и исполнительные съёмки.</li>
+                </ul>
+
+                <div class="project__result">
+                  <div class="project__result-title">Результат</div>
+                  <div class="project__result-text">Комплект исполнительных схем и результаты контрольных измерений по выполненным этапам.</div>
+                </div>
+
+                <a class="btn btn--blue project__btn" href="">Обсудить похожий объект <i></i></a>
+              </div>
+            </div>
+
+            <div class="project" data-category="geodesy">
+              <div class="project__left">
+                <div class="project__media">
+                  <img src="img/project-photo.jpg" alt="">
+                </div>
+
+                <div class="project__meta">
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-location.svg" alt="">Локация</div>
+                    <div class="project__meta-value">Г. Москва Ул. Пушкина дом Колотушкина 10</div>
+                  </div>
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-calendar.svg" alt="">Период работ</div>
+                    <div class="project__meta-value">10.25 -05.26</div>
+                  </div>
+                </div>
+
+                <div class="project__divider"></div>
+
+                <div class="project__materials">
+                  <div class="project__materials-title">Материалы проекта</div>
+                  <div class="project__chips">
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Исполнительные схемы</div>
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Результаты измерений</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project__info">
+                <div class="project__badge">Геодезия</div>
+                <div class="h2 project__title">Жилой комплекс</div>
+                <div class="project__subtitle">Геодезическое сопровождение строительства</div>
+                <div class="project__desc">Многоквартирный жилой комплекс с благоустройством прилегающей территории.</div>
+                <div class="project__desc"><b>Задача.</b> Обеспечить единую геодезическую основу и контроль геометрии на этапах строительства.</div>
+
+                <div class="project__works-title">Выполненные работы</div>
+                <ul class="checklist checklist--blue project__works">
+                  <li>Создание и проверка разбивочной основы.</li>
+                  <li>Вынос осей и проектных отметок.</li>
+                  <li>Контроль положения конструкции и исполнительные съёмки.</li>
+                </ul>
+
+                <div class="project__result">
+                  <div class="project__result-title">Результат</div>
+                  <div class="project__result-text">Комплект исполнительных схем и результаты контрольных измерений по выполненным этапам.</div>
+                </div>
+
+                <a class="btn btn--blue project__btn" href="">Обсудить похожий объект <i></i></a>
+              </div>
+            </div>
+
+            <div class="project" data-category="complex">
+              <div class="project__left">
+                <div class="project__media">
+                  <img src="img/project-photo.jpg" alt="">
+                </div>
+
+                <div class="project__meta">
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-location.svg" alt="">Локация</div>
+                    <div class="project__meta-value">Г. Москва Ул. Пушкина дом Колотушкина 10</div>
+                  </div>
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-calendar.svg" alt="">Период работ</div>
+                    <div class="project__meta-value">10.25 -05.26</div>
+                  </div>
+                </div>
+
+                <div class="project__divider"></div>
+
+                <div class="project__materials">
+                  <div class="project__materials-title">Материалы проекта</div>
+                  <div class="project__chips">
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Исполнительные схемы</div>
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Результаты измерений</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project__info">
+                <div class="project__badge">Геодезия</div>
+                <div class="h2 project__title">Жилой комплекс</div>
+                <div class="project__subtitle">Геодезическое сопровождение строительства</div>
+                <div class="project__desc">Многоквартирный жилой комплекс с благоустройством прилегающей территории.</div>
+                <div class="project__desc"><b>Задача.</b> Обеспечить единую геодезическую основу и контроль геометрии на этапах строительства.</div>
+
+                <div class="project__works-title">Выполненные работы</div>
+                <ul class="checklist checklist--blue project__works">
+                  <li>Создание и проверка разбивочной основы.</li>
+                  <li>Вынос осей и проектных отметок.</li>
+                  <li>Контроль положения конструкции и исполнительные съёмки.</li>
+                </ul>
+
+                <div class="project__result">
+                  <div class="project__result-title">Результат</div>
+                  <div class="project__result-text">Комплект исполнительных схем и результаты контрольных измерений по выполненным этапам.</div>
+                </div>
+
+                <a class="btn btn--blue project__btn" href="">Обсудить похожий объект <i></i></a>
+              </div>
+            </div>
+
+            <div class="project" data-category="survey">
+              <div class="project__left">
+                <div class="project__media">
+                  <img src="img/project-photo.jpg" alt="">
+                </div>
+
+                <div class="project__meta">
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-location.svg" alt="">Локация</div>
+                    <div class="project__meta-value">Г. Москва Ул. Пушкина дом Колотушкина 10</div>
+                  </div>
+                  <div class="project__meta-item">
+                    <div class="project__meta-title"><img class="project__meta-icon" src="img/icon-calendar.svg" alt="">Период работ</div>
+                    <div class="project__meta-value">10.25 -05.26</div>
+                  </div>
+                </div>
+
+                <div class="project__divider"></div>
+
+                <div class="project__materials">
+                  <div class="project__materials-title">Материалы проекта</div>
+                  <div class="project__chips">
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Исполнительные схемы</div>
+                    <div class="project__chip"><img class="project__chip-icon" src="img/icon-doc.svg" alt="">Результаты измерений</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project__info">
+                <div class="project__badge">Геодезия</div>
+                <div class="h2 project__title">Жилой комплекс</div>
+                <div class="project__subtitle">Геодезическое сопровождение строительства</div>
+                <div class="project__desc">Многоквартирный жилой комплекс с благоустройством прилегающей территории.</div>
+                <div class="project__desc"><b>Задача.</b> Обеспечить единую геодезическую основу и контроль геометрии на этапах строительства.</div>
+
+                <div class="project__works-title">Выполненные работы</div>
+                <ul class="checklist checklist--blue project__works">
+                  <li>Создание и проверка разбивочной основы.</li>
+                  <li>Вынос осей и проектных отметок.</li>
+                  <li>Контроль положения конструкции и исполнительные съёмки.</li>
+                </ul>
+
+                <div class="project__result">
+                  <div class="project__result-title">Результат</div>
+                  <div class="project__result-text">Комплект исполнительных схем и результаты контрольных измерений по выполненным этапам.</div>
+                </div>
+
+                <a class="btn btn--blue project__btn" href="">Обсудить похожий объект <i></i></a>
+              </div>
+            </div>
+
+          </div>
+        </div>
       </div>
-
-      @@include('var/_project.html')
-      @@include('var/_project.html')
-      @@include('var/_project.html')
-      @@include('var/_project.html')
-      @@include('var/_project.html')
-      @@include('var/_project.html')
     </div>
   </section>
   @@include('var/_cta.html')

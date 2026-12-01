@@ -43,7 +43,9 @@ textarea {
   }
 }
 
-.burger {
+.phone__mob,
+.header__col,
+.burger-w {
   display: none;
 }
 
@@ -84,8 +86,11 @@ body {
   left: 0;
   overflow-y: scroll;
   z-index: 5;  
-  display: none;
-  background: rgba(45, 40, 40, 0.5);
+  display: none;  
+  background: rgba(0, 0, 0, 0.6);
+  &_1 {
+
+  }
 }
 
 .modal-form__layout {
@@ -101,10 +106,20 @@ body {
   margin-bottom: 20px;
   left: 50%;
   transform: translate(-50%, 0%);
-  z-index: 6;   
-  width: 555px; 
-  background-color: #FFF;
+  z-index: 6;     
+  
   min-height: 100px;
+  background: var(--c1);
+  width: 100%;
+  border-radius: 30px;
+  max-width: 400px;  
+  padding: 66px 20px 20px 20px;  
+  input[type="email"],
+  input[type="tel"],
+  input[type="password"],
+  input[type="text"] {
+    margin-top: 20px;
+  }
 }
 
 .modal-form__inner {
@@ -118,9 +133,77 @@ body {
   right: 15px;
   top: 15px;
   z-index: 7;
-  width: 24px;
-  height: 24px;
+  width: 36px;
+  height: 36px;
+  border-radius: 100%;  
   background: url("../img/close-w.svg") no-repeat 0 0;
+}
+
+.modal-form__title {
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 1;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+
+.cookies {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(#000, 0.6); 
+  display: flex;  
+  justify-content: flex-end;
+  flex-direction: column;
+  opacity: 0;
+  visibility: hidden;
+  &.show {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+.cookies_inn {
+  position: relative;
+  background: var(--c1);
+  padding: 30px 30px 38px 30px;
+  text-align: center;  
+  z-index: 2;
+  width: 100%;  
+  transition: 0.33s;
+  z-index: 20;
+  @media (max-width : 640px) {
+    padding-top: 20px;
+    padding-bottom: 30px;
+  }
+  .contain {
+    padding: 0 40px;
+  }
+}
+
+.cookies__text {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: center;    
+  color: #fff;
+  margin-bottom: 20px;
+  @media (max-width : 640px) {
+    font-size: 14px;
+  }
+}
+.accept__close {
+  position: absolute;
+  right: 21px;
+  top: 21px;
+  background: none;
+  border: none;
+  outline: none;    
+  box-shadow: none;
 }
 
 
@@ -182,10 +265,16 @@ body {
   i {
     background-image: url("../img/arrow-blue.svg");
     background-repeat: no-repeat;
-    background-position: center;
+    background-position: center;    
+    transition: 0.33s;
   }
   &:hover {
-    background: #e7eff3;
+    /*background: #e7eff3;*/
+    background: #217ba2;
+    color: #FFF;
+    i {
+      background-image: url("../img/arrow-white.svg");
+    }
   }
   i.prev {
     background-image: url('../img/arrow-left-white.svg');
@@ -194,8 +283,8 @@ body {
   }
 }
 
-.btn--blue {
-  background: #0e5e81;
+.btn--blue {  
+  background: #217ba2;
   color: #ffffff;
   &:hover {
     background: #0b4d6a;
@@ -362,6 +451,25 @@ body {
     font-size: 15px;
     font-weight: 600;
     line-height: 1;
+    &:not(:first-child) {
+      &:before {
+        margin: 0 80px;
+        content: "";
+        display: block;
+        background-color: #b7ceda;
+        width: 1px;
+        height: 20px;
+        @media (max-width : 1440px) {
+          margin: 0 40px;
+        }
+        @media (max-width : 1199px) {
+          margin: 0 20px;
+        }
+        @media (max-width : 991px) {
+          display: none;
+        }
+      }  
+    }
     a {
       color: #2d2a2a;
       &:hover {
@@ -388,6 +496,7 @@ body {
   -webkit-background-size: 14px;
   -o-background-size: 14px;
   background-size: 14px;
+  display: none;
 }
 
 
@@ -678,6 +787,15 @@ body {
 .dept__btn {
   width: 100%;
   margin-top: auto;
+  @media (any-hover: hover) {
+    &:hover {
+      background: var(--c1);
+      color: #FFF;
+      i {
+        background-image: url(../img/arrow-white.svg);
+      }
+    }
+  }
 }
 
 .dept__media {
@@ -933,7 +1051,7 @@ textarea {
 }
 
 .form__submit:hover {
-  background: #e7eff3;
+
 }
 
 .form__check {
@@ -1187,7 +1305,8 @@ textarea {
   color: #0e5e81;
   font-size: 18px;
   font-weight: 600;
-  line-height: 1;
+  line-height: 1;  
+  transition: 0.33s;
   &:after {
     content: "";
     display: inline-block;
@@ -1196,12 +1315,17 @@ textarea {
     height: 16px;    
     background: url("../img/arrow-blue.svg") no-repeat center;
   }
+  @media (any-hover: hover) {
+    &:hover {      
+      text-decoration: none;
+      gap: 15px;
+    }
+  }
 }
 
-.dir__link:hover {
-  color: #0b4d6a;
-  text-decoration: none;
-}
+
+
+
 
 
 /* Typical situations */
@@ -1392,7 +1516,8 @@ textarea {
   color: #ffffff;
   font-size: 18px;
   font-weight: 600;
-  line-height: 1;
+  line-height: 1;  
+  transition: 0.33s;
   i {
     content: "";
     display: block;
@@ -1402,12 +1527,15 @@ textarea {
     background: url("../img/arrow-white.svg") no-repeat center;
     margin-left: 10px;
   }
+  @media (any-hover: hover) {
+    &:hover {      
+      gap: 15px;
+      text-decoration: none;
+    }
+  }
 }
 
-.related-card__link:hover {
-  color: #b7ceda;
-  text-decoration: none;
-}
+
 
 
 /* Page heroes */
@@ -1421,6 +1549,10 @@ textarea {
   color: #ffffff;
   padding-bottom: 80px;
   background-image: url("../img/contacts-hero-bg.jpg");
+}
+
+.phero--contacts {
+  min-height: 626px;
 }
 
 .phero--projects {
@@ -2208,6 +2340,9 @@ textarea {
   margin-left: 10px;
 }
 
+
+
+
 /* Department feature */
 
 .dept-feature {
@@ -2325,13 +2460,23 @@ textarea {
     height: 10px;
     margin-left: auto;
     background: url("../img/arrow-blue.svg") no-repeat center;
+    
+    transition: 0.33s;
+  }
+  @media (any-hover: hover) {
+    &:hover {
+      background: #f4f8fa;
+      text-decoration: none;
+      &:after {
+        transform: translateX(5px);
+      }
+    }
   }
 }
 
-.dept-feature__item:hover {
-  background: #f4f8fa;
-  text-decoration: none;
-}
+
+
+
 
 .dept-feature__icon {
   flex: none;
@@ -2714,7 +2859,8 @@ textarea {
   color: #0e5e81;
   font-size: 18px;
   font-weight: 600;
-  line-height: 1;
+  line-height: 1;  
+  transition: 0.33s;
   i {
     width: 20px;
     height: 10px;
@@ -2723,11 +2869,17 @@ textarea {
     background-repeat: no-repeat;
     background-position: center;
   }
+  @media (any-hover: hover) {
+    &:hover {
+      gap: 15px;
+      color: #0b4d6a;
+      text-decoration: none;
+    }
+  }
 }
 
 .gro-bottom-card__link:hover {
-  color: #0b4d6a;
-  text-decoration: none;
+
 }
 
 .gro-bottom-card__arrow {
@@ -2788,7 +2940,6 @@ textarea {
 
 
 @import "_index.scss";
-@import "_page0.scss";
 @import "_content.scss";
 @import "_after-styless";
 

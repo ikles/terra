@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>14. pop up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
+  <link rel="stylesheet" href="css/slick.css">
+  <link rel="stylesheet" href="css/select2.min.css">
+  <link rel="stylesheet" href="css/jquery.fancybox.min.css">
+  <link rel="stylesheet" href="css/main.css">  
+</head>
+<body>
+  <div class="wrapper">
+<header class="head">
+  <div class="head__top" data-da=",.header__col,767,0">
+    <nav class="head__nav">
+      <a class="active" href="">Главная</a>
+      <a href="#">О компании</a>
+      <a href="#">Услуги</a>
+      <a href="#">Проекты</a>
+      <a href="#">Отзывы</a>
+      <a href="#">Контакты</a>
+    </nav>
+  </div>
+  <div class="head__main">
+    <div class="contain head__contain">
+      <div class="head__contacts" data-da=",.header__col,767,2">
+        <div class="head__phones">
+          <a class="head__phone" href="tel:+74822476565">
+            <svg class="head__phone-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6.7 3.6h2.2c.5 0 .9.3 1.1.8l1.2 3c.2.4.1.9-.2 1.2L9.4 10.2a13.2 13.2 0 0 0 4.4 4.4l1.6-1.6c.3-.3.8-.4 1.2-.2l3 1.2c.5.2.8.6.8 1.1v2.2c0 1-.8 1.9-1.9 1.9C10 19.2 4.8 14 4.8 5.5c0-1 .9-1.9 1.9-1.9Z" stroke="#0e5e81" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            <span class="head__phone-txt">+7 (4822) 47-65-65</span>
+          </a>
+          <a class="head__phone" href="tel:+79806361711">
+            <svg class="head__phone-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6.7 3.6h2.2c.5 0 .9.3 1.1.8l1.2 3c.2.4.1.9-.2 1.2L9.4 10.2a13.2 13.2 0 0 0 4.4 4.4l1.6-1.6c.3-.3.8-.4 1.2-.2l3 1.2c.5.2.8.6.8 1.1v2.2c0 1-.8 1.9-1.9 1.9C10 19.2 4.8 14 4.8 5.5c0-1 .9-1.9 1.9-1.9Z" stroke="#0e5e81" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            <span class="head__phone-txt">+7 (980) 636-17-11</span>
+          </a>
+        </div>
+        <ul class="head__socials">
+          <li class="head__social-item">
+            <a class="head__social" href="#">
+              <img src="img/social-vk.svg" alt="" width="42" height="42">
+            </a>
+          </li>
+          <li class="head__social-item">
+            <a class="head__social" href="#">
+              <img src="img/social-tg.svg" alt="" width="42" height="42">
+            </a>
+          </li>
+          <li class="head__social-item">
+            <a class="head__social" href="#">
+              <img src="img/social-wa.svg" alt="" width="42" height="42">
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <a class="head__logo" href="./index.html">
+        <img src="img/logo.svg" alt="">
+      </a>
+
+      <div class="head__cta" data-da=",.header__col,767,5">
+        <div class="head__cta-note">Прием по записи</div>
+        <a class="head__cta-btn btn btn--blue btn-js-1" href="#">Оставить заявку</a>
+      </div>
+      <a href="tel:+7482273-43-60" class="phone__mob">+7482273-43-60</a>
+      <div class="burger__w">
+        <span class="burger"></span>  
+      </div>
+
+    </div><!--contain-->
+    <div class="header__col mobile__mnu cpadding">
+      
+    </div>
+  </div>
+
+  <div class="head__services" data-da=",.header__col,767,1">
+    <div class="head__services-inner">
+      <nav class="head__services-list">
+        <li class="active">
+          <a  href="#">Геодезический</a>
+          <i class="head__service-icon"></i>
+        </li>
+        <li>
+          <a  href="#">Кадастровый</a>
+          <i class="head__service-icon"></i>
+        </li>
+        <li>
+          <a  href="#">Отдел изысканий</a>
+          <i class="head__service-icon"></i>
+        </li>
+        <li>
+          <a  href="#">Юридический</a>
+          <i class="head__service-icon"></i>
+        </li>
+      </nav>
+    </div>
+  </div>  
+</header>
+<main class="main">
+  
+
+  <section class="content-page0">
+    <div class="contain">
+      <a class="btn btn--blue btn-js-1" href="#">Открыть форму</a>
+    </div>
+  </section>
+
+  </main>
+<footer class="foot">
+  <div class="contain foot__contain">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <a class="foot__logo" href="./index.html">
+          <img src="img/logo-light.svg" alt="">
+        </a>
+        <div class="foot__desc">Комплексные решения в сфере геодезии, кадастра, изысканий и права в Твери и Тверской области.</div>
+        <ul class="foot__socials">
+          <li class="foot__social-item">
+            <a class="foot__social" href="#">
+              <img src="img/social-vk.svg" alt="">
+            </a>
+          </li>
+          <li class="foot__social-item">
+            <a class="foot__social" href="#">
+              <img src="img/social-tg.svg" alt="">
+            </a>
+          </li>
+          <li class="foot__social-item">
+            <a class="foot__social" href="#">
+              <img src="img/social-wa.svg" alt="">
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <div class="foot__col-title">Отделы</div>
+        <ul class="foot__list">
+          <li><a href="#">Геодезический отдел</a></li>
+          <li><a href="#">Кадастровый отдел</a></li>
+          <li><a href="#">Отдел изысканий</a></li>
+          <li><a href="#">Юридический отдел</a></li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <div class="foot__col-title">Компания</div>
+        <ul class="foot__list">
+          <li><a href="#">О компании</a></li>
+          <li><a href="#">Проекты</a></li>
+          <li><a href="#">Отзывы</a></li>
+          <li><a href="#">Контакты</a></li>
+        </ul>
+      </div>
+
+      <div class="foot__col foot__col--contacts">
+        <div class="foot__col-title foot__col-title--contacts">Контакты</div>
+        <ul class="foot__list">
+          <li>
+            <a href="tel:+74822734360">+7 (4822) 73-43-60</a>
+          </li>
+          <li>
+            <a href="mailto:info@terratver.ru">info@terratver.ru</a>
+          </li>
+          <li>
+            <div class="foot__address">г. Тверь, ул. Московская, д. 1, пом. XVI, офис 2</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot__bottom">
+      <div class="foot__copy">© 2017–2026 ТЕРРА. Все права защищены.</div>
+      <a class="foot__policy" href="#">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+</div>
+  <div class="cookies">
+  <div class="cookies_inn">
+    <div class="contain">
+      <div class="cookies__content">
+        <button class="accept__close">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2.13388 0.366113C1.64573 -0.122038 0.854272 -0.122038 0.366117 0.366113C-0.122039 0.854264 -0.122039 1.64571 0.366117 2.13386L8.23233 10L0.366117 17.8661C-0.122038 18.3543 -0.122039 19.1457 0.366117 19.6339C0.854272 20.122 1.64573 20.122 2.13388 19.6339L10.0001 11.7677L17.8661 19.6337C18.3543 20.1218 19.1457 20.1218 19.6339 19.6337C20.122 19.1455 20.122 18.3541 19.6339 17.8659L11.7679 10L19.6339 2.13405C20.122 1.6459 20.122 0.854453 19.6339 0.366302C19.1457 -0.121849 18.3543 -0.121849 17.8661 0.366302L10.0001 8.23225L2.13388 0.366113Z" fill="white" />
+          </svg>    
+        </button>
+        <div class="cookies__text">
+          Этот сайт использует файлы cookies и сервисы сбора технических данных  посетителей (данные об IP-адресе, местоположении и др.) для обеспечения  работоспособности и улучшения качества обслуживания. Продолжая  использовать наш сайт, вы автоматически соглашаетесь с использованием  данных технологий.
+        </div>
+      </div>
+      <button class="btn cookies__btn">
+        Принимаю
+      </button>
+    </div>
+  </div>
+</div>
+
+  <div class="modal-overlay modal-overlay_1">        
+    <div class="modal-form__layout"></div>
+    <div class="modal-form__block">     
+        <span class="modal-close modal-close_1"></span>
+      <div class="modal-form__inner">
+      <div class="modal-form__title">
+        Отправить заявку
+      </div>
+      <form>                
+        <input type="text" placeholder="Ваше имя" required>
+        <input class="tel" type="tel" placeholder="Телефон" required>
+        <label class="form__check">
+          <input class="form__check-input" type="checkbox" name="agree" checked required>
+          <span class="form__check-text">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a>.</span>
+        </label> 
+        <button class="form__submit btn" type="submit">Отправить заявку</button>
+      </form>
+        
+      </div>
+    </div>
+  </div><!--modal-overlay-->
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>  
+<script src="js/jquery.maskedinput.min.js"></script>
+<script src="js/slick.min.js"></script>
+<script src="js/select2.min.js"></script>
+<script src="js/jquery.fancybox.min.js"></script>
+<script src="js/common.js"></script>
+<script src="js/dynamic_adapt.js"></script>
+
+</body>
+</html>
